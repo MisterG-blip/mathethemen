@@ -1,0 +1,1027 @@
+{
+ "bereiche": {
+  "B": "Basis",
+  "A": "Analysis",
+  "S": "Stochastik",
+  "L": "Lineare Algebra / Analytische Geometrie"
+ },
+ "themen": [
+  {
+   "id": "zahl",
+   "name": "Zahlbereiche",
+   "stufe": 0,
+   "bereich": "B",
+   "baut_auf": [],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "ℕ, ℤ, ℚ, ℝ unterscheiden",
+     "beispiel": ""
+    },
+    {
+     "text": "Zahlengerade und Intervalle",
+     "beispiel": ""
+    },
+    {
+     "text": "Teilbarkeit, Primzahlen",
+     "beispiel": ""
+    },
+    {
+     "text": "Betrag einer Zahl",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "rech",
+   "name": "Rechnen und Bruchrechnung",
+   "stufe": 1,
+   "bereich": "B",
+   "baut_auf": [
+    "zahl"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Brüche und Prozente",
+     "beispiel": ""
+    },
+    {
+     "text": "Potenzgesetze",
+     "beispiel": ""
+    },
+    {
+     "text": "Wurzeln als Potenzen",
+     "beispiel": ""
+    },
+    {
+     "text": "Logarithmus und Logarithmengesetze",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "geo",
+   "name": "Geometrie der Sekundarstufe I",
+   "stufe": 1,
+   "bereich": "B",
+   "baut_auf": [
+    "zahl"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Winkel, Dreiecke, Pythagoras",
+     "beispiel": ""
+    },
+    {
+     "text": "Strahlensätze, Ähnlichkeit",
+     "beispiel": ""
+    },
+    {
+     "text": "Flächen und Volumina",
+     "beispiel": ""
+    },
+    {
+     "text": "Sinus, Kosinus, Tangens im Dreieck",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "term",
+   "name": "Terme und Gleichungen",
+   "stufe": 2,
+   "bereich": "B",
+   "baut_auf": [
+    "rech"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Terme umformen, binomische Formeln",
+     "beispiel": ""
+    },
+    {
+     "text": "Ausklammern, Faktorisieren",
+     "beispiel": ""
+    },
+    {
+     "text": "Lineare und quadratische Gleichungen (pq-Formel)",
+     "beispiel": "Löse x² − 4x − 5 = 0. Es ist p = −4 und q = −5, also x = 2 ± √(4 + 5) = 2 ± 3. Lösungen: x₁ = 5 und x₂ = −1."
+    },
+    {
+     "text": "Substitution bei Gleichungen höheren Grades",
+     "beispiel": ""
+    },
+    {
+     "text": "Ungleichungen lösen",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "fkt",
+   "name": "Funktionen und Transformationen",
+   "stufe": 3,
+   "bereich": "A",
+   "baut_auf": [
+    "term"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Funktionsbegriff, Definitions- und Wertemenge",
+     "beispiel": ""
+    },
+    {
+     "text": "Lineare und quadratische Funktionen",
+     "beispiel": ""
+    },
+    {
+     "text": "Potenzfunktionen",
+     "beispiel": ""
+    },
+    {
+     "text": "Verschieben, Strecken, Spiegeln",
+     "beispiel": ""
+    },
+    {
+     "text": "Symmetrie (gerade/ungerade)",
+     "beispiel": ""
+    },
+    {
+     "text": "Verkettung und Umkehrfunktion",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "ganz",
+   "name": "Ganzrationale Funktionen",
+   "stufe": 4,
+   "bereich": "A",
+   "baut_auf": [
+    "fkt"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Grad und Verhalten im Unendlichen",
+     "beispiel": ""
+    },
+    {
+     "text": "Nullstellen und Linearfaktoren",
+     "beispiel": ""
+    },
+    {
+     "text": "Polynomdivision",
+     "beispiel": ""
+    },
+    {
+     "text": "Funktionsterm aus Bedingungen bestimmen",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "expl",
+   "name": "Exponential- und Logarithmusfunktion",
+   "stufe": 4,
+   "bereich": "A",
+   "baut_auf": [
+    "fkt",
+    "rech"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Funktion e^x und Basis e",
+     "beispiel": ""
+    },
+    {
+     "text": "Logarithmus als Umkehrfunktion",
+     "beispiel": ""
+    },
+    {
+     "text": "Exponentialgleichungen lösen",
+     "beispiel": ""
+    },
+    {
+     "text": "Wachstums- und Zerfallsprozesse",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "trig",
+   "name": "Trigonometrische Funktionen",
+   "stufe": 4,
+   "bereich": "A",
+   "baut_auf": [
+    "fkt",
+    "geo"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Bogenmaß",
+     "beispiel": ""
+    },
+    {
+     "text": "Graphen von sin und cos",
+     "beispiel": ""
+    },
+    {
+     "text": "Amplitude, Periode, Verschiebung",
+     "beispiel": ""
+    },
+    {
+     "text": "Trigonometrische Gleichungen",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "grenz",
+   "name": "Grenzwerte und Stetigkeit",
+   "stufe": 5,
+   "bereich": "A",
+   "baut_auf": [
+    "ganz",
+    "expl"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Verhalten für x gegen ±∞",
+     "beispiel": ""
+    },
+    {
+     "text": "Grenzwert an einer Stelle",
+     "beispiel": ""
+    },
+    {
+     "text": "Stetigkeit",
+     "beispiel": ""
+    },
+    {
+     "text": "Asymptoten bestimmen",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "diff",
+   "name": "Ableitung: Begriff",
+   "stufe": 5,
+   "bereich": "A",
+   "baut_auf": [
+    "grenz"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Mittlere und lokale Änderungsrate",
+     "beispiel": ""
+    },
+    {
+     "text": "Differenzenquotient zum Differenzialquotient",
+     "beispiel": ""
+    },
+    {
+     "text": "Tangentensteigung",
+     "beispiel": ""
+    },
+    {
+     "text": "Ableitungsfunktion",
+     "beispiel": ""
+    },
+    {
+     "text": "Differenzierbarkeit",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "regel",
+   "name": "Ableitungsregeln",
+   "stufe": 6,
+   "bereich": "A",
+   "baut_auf": [
+    "diff"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Potenz-, Faktor-, Summenregel",
+     "beispiel": ""
+    },
+    {
+     "text": "Ableitung von e^x, ln x, sin x, cos x",
+     "beispiel": ""
+    },
+    {
+     "text": "Produktregel",
+     "beispiel": ""
+    },
+    {
+     "text": "Kettenregel",
+     "beispiel": "f(x) = (3x + 1)². Äußere Funktion u² (Ableitung 2u), innere Funktion 3x + 1 (Ableitung 3). Also f′(x) = 2(3x + 1)·3 = 6(3x + 1)."
+    },
+    {
+     "text": "Quotientenregel",
+     "eA": true,
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "kurve",
+   "name": "Kurvendiskussion",
+   "stufe": 7,
+   "bereich": "A",
+   "baut_auf": [
+    "regel"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Monotonie und Extremstellen",
+     "beispiel": ""
+    },
+    {
+     "text": "Krümmung und Wendestellen",
+     "beispiel": ""
+    },
+    {
+     "text": "Notwendige und hinreichende Bedingungen",
+     "beispiel": ""
+    },
+    {
+     "text": "Randextrema",
+     "beispiel": ""
+    },
+    {
+     "text": "Graph skizzieren",
+     "beispiel": ""
+    },
+    {
+     "text": "Zusammenhang f, f′, f″ am Graphen",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "int",
+   "name": "Integral: Stammfunktion und Hauptsatz",
+   "stufe": 7,
+   "bereich": "A",
+   "baut_auf": [
+    "regel"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Rekonstruktion von Beständen",
+     "beispiel": ""
+    },
+    {
+     "text": "Flächenbilanz (orientierter Flächeninhalt)",
+     "beispiel": ""
+    },
+    {
+     "text": "Stammfunktionen bilden",
+     "beispiel": ""
+    },
+    {
+     "text": "Hauptsatz der Differenzial- und Integralrechnung",
+     "beispiel": ""
+    },
+    {
+     "text": "Lineare Substitution",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "opt",
+   "name": "Optimierung und Modellierung",
+   "stufe": 8,
+   "bereich": "A",
+   "baut_auf": [
+    "kurve"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Extremwertaufgaben mit Nebenbedingung",
+     "beispiel": ""
+    },
+    {
+     "text": "Tangente und Normale",
+     "beispiel": ""
+    },
+    {
+     "text": "Modellieren mit Funktionen",
+     "beispiel": ""
+    },
+    {
+     "text": "Funktionenscharen und Ortskurven",
+     "eA": true,
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "intan",
+   "name": "Integral: Anwendungen",
+   "stufe": 8,
+   "bereich": "A",
+   "baut_auf": [
+    "int"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Flächeninhalt zwischen Graphen",
+     "beispiel": ""
+    },
+    {
+     "text": "Mittelwert einer Funktion",
+     "beispiel": ""
+    },
+    {
+     "text": "Zu- und Abflussprobleme",
+     "beispiel": ""
+    },
+    {
+     "text": "Uneigentliche Integrale",
+     "eA": true,
+     "beispiel": ""
+    },
+    {
+     "text": "Rotationsvolumen",
+     "eA": true,
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "dgl",
+   "name": "Wachstumsmodelle und Differenzialgleichungen",
+   "stufe": 8,
+   "bereich": "A",
+   "baut_auf": [
+    "expl",
+    "int"
+   ],
+   "nur_eA": true,
+   "kompetenzen": [
+    {
+     "text": "Exponentielles und beschränktes Wachstum",
+     "beispiel": ""
+    },
+    {
+     "text": "Logistisches Wachstum",
+     "beispiel": ""
+    },
+    {
+     "text": "Lösung einer Differenzialgleichung nachweisen",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "sdat",
+   "name": "Daten und Zufall: Grundlagen",
+   "stufe": 2,
+   "bereich": "S",
+   "baut_auf": [
+    "zahl"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Relative Häufigkeit, Mittelwert, Median, Streuung",
+     "beispiel": ""
+    },
+    {
+     "text": "Laplace-Wahrscheinlichkeit",
+     "beispiel": ""
+    },
+    {
+     "text": "Baumdiagramm und Pfadregeln",
+     "beispiel": ""
+    },
+    {
+     "text": "Zählen: n!, Binomialkoeffizient",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "bed",
+   "name": "Bedingte Wahrscheinlichkeit",
+   "stufe": 4,
+   "bereich": "S",
+   "baut_auf": [
+    "sdat"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Vierfeldertafel",
+     "beispiel": ""
+    },
+    {
+     "text": "Bedingte Wahrscheinlichkeit",
+     "beispiel": ""
+    },
+    {
+     "text": "Stochastische Unabhängigkeit",
+     "beispiel": ""
+    },
+    {
+     "text": "Umkehrung eines Baumdiagramms (Bayes)",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "zv",
+   "name": "Zufallsgrößen",
+   "stufe": 5,
+   "bereich": "S",
+   "baut_auf": [
+    "bed"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Wahrscheinlichkeitsverteilung",
+     "beispiel": ""
+    },
+    {
+     "text": "Erwartungswert",
+     "beispiel": ""
+    },
+    {
+     "text": "Varianz und Standardabweichung",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "bin",
+   "name": "Binomialverteilung",
+   "stufe": 6,
+   "bereich": "S",
+   "baut_auf": [
+    "zv",
+    "rech"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Bernoulli-Kette",
+     "beispiel": ""
+    },
+    {
+     "text": "Formel von Bernoulli",
+     "beispiel": ""
+    },
+    {
+     "text": "Kumulierte Wahrscheinlichkeit",
+     "beispiel": ""
+    },
+    {
+     "text": "Erwartungswert und σ",
+     "beispiel": ""
+    },
+    {
+     "text": "„Mindestens-ein-Treffer“-Aufgaben",
+     "beispiel": ""
+    },
+    {
+     "text": "Histogramm deuten",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "name": "Hypothesentests",
+   "stufe": 7,
+   "bereich": "S",
+   "baut_auf": [
+    "bin"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Nullhypothese und Gegenhypothese",
+     "beispiel": ""
+    },
+    {
+     "text": "Annahme- und Ablehnungsbereich",
+     "beispiel": ""
+    },
+    {
+     "text": "Fehler 1. und 2. Art",
+     "beispiel": ""
+    },
+    {
+     "text": "Signifikanzniveau",
+     "beispiel": ""
+    },
+    {
+     "text": "Zweiseitiger Test",
+     "eA": true,
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "norm",
+   "name": "Normalverteilung",
+   "stufe": 7,
+   "bereich": "S",
+   "baut_auf": [
+    "zv",
+    "int"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Dichtefunktion, Glockenkurve",
+     "beispiel": ""
+    },
+    {
+     "text": "Parameter μ und σ",
+     "beispiel": ""
+    },
+    {
+     "text": "Wahrscheinlichkeiten berechnen",
+     "beispiel": ""
+    },
+    {
+     "text": "Näherung der Binomialverteilung",
+     "eA": true,
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "konf",
+   "name": "Prognose- und Konfidenzintervalle",
+   "stufe": 8,
+   "bereich": "S",
+   "baut_auf": [
+    "bin",
+    "norm"
+   ],
+   "nur_eA": true,
+   "kompetenzen": [
+    {
+     "text": "Prognoseintervall für relative Häufigkeiten",
+     "beispiel": ""
+    },
+    {
+     "text": "Konfidenzintervall deuten",
+     "beispiel": ""
+    },
+    {
+     "text": "Stichprobenumfang bestimmen",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "vek",
+   "name": "Vektoren im Raum",
+   "stufe": 3,
+   "bereich": "L",
+   "baut_auf": [
+    "geo",
+    "term"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "3D-Koordinatensystem",
+     "beispiel": ""
+    },
+    {
+     "text": "Ortsvektor, Verbindungsvektor",
+     "beispiel": ""
+    },
+    {
+     "text": "Addition, Skalarmultiplikation",
+     "beispiel": ""
+    },
+    {
+     "text": "Betrag, Einheitsvektor",
+     "beispiel": ""
+    },
+    {
+     "text": "Linearkombination",
+     "beispiel": ""
+    },
+    {
+     "text": "Lineare Abhängigkeit, Kollinearität",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "lgs",
+   "name": "Lineare Gleichungssysteme",
+   "stufe": 3,
+   "bereich": "L",
+   "baut_auf": [
+    "term"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Einsetz- und Additionsverfahren",
+     "beispiel": ""
+    },
+    {
+     "text": "Gauß-Algorithmus",
+     "beispiel": ""
+    },
+    {
+     "text": "Lösungsmenge: keine, eine, unendlich viele",
+     "beispiel": ""
+    },
+    {
+     "text": "Parameterlösungen",
+     "beispiel": ""
+    },
+    {
+     "text": "Rechnereinsatz",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "ger",
+   "name": "Geraden",
+   "stufe": 4,
+   "bereich": "L",
+   "baut_auf": [
+    "vek",
+    "lgs"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Parametergleichung",
+     "beispiel": ""
+    },
+    {
+     "text": "Punktprobe",
+     "beispiel": ""
+    },
+    {
+     "text": "Lage zweier Geraden (identisch, parallel, schneidend, windschief)",
+     "beispiel": ""
+    },
+    {
+     "text": "Schnittpunkt berechnen",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "mat",
+   "name": "Matrizen",
+   "stufe": 4,
+   "bereich": "L",
+   "baut_auf": [
+    "lgs"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Matrix als Datenspeicher",
+     "beispiel": ""
+    },
+    {
+     "text": "Addition, Skalar- und Matrizenmultiplikation",
+     "beispiel": ""
+    },
+    {
+     "text": "Inverse Matrix",
+     "beispiel": ""
+    },
+    {
+     "text": "Verflechtungen (Materialbedarf)",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "skal",
+   "name": "Skalarprodukt und Orthogonalität",
+   "stufe": 5,
+   "bereich": "L",
+   "baut_auf": [
+    "vek"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Skalarprodukt berechnen",
+     "beispiel": ""
+    },
+    {
+     "text": "Orthogonalität prüfen",
+     "beispiel": ""
+    },
+    {
+     "text": "Winkel zwischen Vektoren",
+     "beispiel": ""
+    },
+    {
+     "text": "Abstand zweier Punkte",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "eb",
+   "name": "Ebenen",
+   "stufe": 6,
+   "bereich": "L",
+   "baut_auf": [
+    "ger",
+    "skal"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Parameterform",
+     "beispiel": ""
+    },
+    {
+     "text": "Normalenform und Koordinatenform",
+     "beispiel": ""
+    },
+    {
+     "text": "Kreuzprodukt",
+     "beispiel": ""
+    },
+    {
+     "text": "Umwandlung der Formen",
+     "beispiel": ""
+    },
+    {
+     "text": "Spurpunkte, Punktprobe",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "proz",
+   "name": "Übergangsprozesse",
+   "stufe": 6,
+   "bereich": "L",
+   "baut_auf": [
+    "mat"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Übergangsmatrix und Zustandsvektor",
+     "beispiel": ""
+    },
+    {
+     "text": "Entwicklung über mehrere Schritte",
+     "beispiel": ""
+    },
+    {
+     "text": "Stationäre Verteilung",
+     "beispiel": ""
+    },
+    {
+     "text": "Fixvektor als Gleichgewicht",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "abb",
+   "name": "Abbildungen mit Matrizen",
+   "stufe": 6,
+   "bereich": "L",
+   "baut_auf": [
+    "mat",
+    "vek"
+   ],
+   "nur_eA": true,
+   "kompetenzen": [
+    {
+     "text": "Verschiebung, Streckung, Drehung",
+     "beispiel": ""
+    },
+    {
+     "text": "Abbildungsmatrix aufstellen",
+     "beispiel": ""
+    },
+    {
+     "text": "Fixpunkte",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "lage",
+   "name": "Lagebeziehungen und Schnitte",
+   "stufe": 7,
+   "bereich": "L",
+   "baut_auf": [
+    "eb"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Gerade und Ebene",
+     "beispiel": ""
+    },
+    {
+     "text": "Ebene und Ebene",
+     "beispiel": ""
+    },
+    {
+     "text": "Schnittgerade",
+     "beispiel": ""
+    },
+    {
+     "text": "Schnittwinkel",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "abst",
+   "name": "Abstände und Winkel",
+   "stufe": 8,
+   "bereich": "L",
+   "baut_auf": [
+    "lage"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Abstand Punkt–Ebene",
+     "beispiel": ""
+    },
+    {
+     "text": "Abstand Punkt–Gerade",
+     "beispiel": ""
+    },
+    {
+     "text": "Winkel Gerade–Ebene",
+     "beispiel": ""
+    },
+    {
+     "text": "Abstand windschiefer Geraden",
+     "eA": true,
+     "beispiel": ""
+    },
+    {
+     "text": "Spiegelung an Ebene",
+     "eA": true,
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "koerp",
+   "name": "Körper und Anwendungen",
+   "stufe": 8,
+   "bereich": "L",
+   "baut_auf": [
+    "eb"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Dreiecks- und Parallelogrammfläche",
+     "beispiel": ""
+    },
+    {
+     "text": "Volumen von Pyramide und Prisma",
+     "beispiel": ""
+    },
+    {
+     "text": "Modellieren (Dächer, Schatten, Flugbahnen)",
+     "beispiel": ""
+    }
+   ]
+  }
+ ]
+}
