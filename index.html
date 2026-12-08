@@ -1,156 +1,33 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-    <meta charset="utf-8">
-        <title>Mathe-Abitur Hamburg: Themenlandkarte</title>
-        <meta name="claude:search" content="Interaktive 3D-Landkarte aller Mathematik-Abiturthemen (Hamburg, gA und eA). Von der Basis (Zahlen, Terme) bis zu Analysis, Stochastik und Linearer Algebra/Analytischer Geometrie. Drehbares Netz, aufklappbare Kompetenzlisten und eine Abhak-Checkliste für den Lernstand.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <style>
-        :root{--bg:#f6f7f4;--panel:#fff;--ink:#1d2420;--mute:#66706a;--line:#d9ddd6;--cB:#6f7f68;--cA:#2c6fd1;--cS:#c9831a;--cL:#8548c9;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-        @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121613;--panel:#1b211d;--ink:#e8ede9;--mute:#9aa59e;--line:#2e3731;--cB:#97a890;--cA:#6aa2ff;--cS:#f0b04a;--cL:#b585ff;color-scheme:dark}}
-        :root[data-theme="dark"]{--bg:#121613;--panel:#1b211d;--ink:#e8ede9;--mute:#9aa59e;--line:#2e3731;--cB:#97a890;--cA:#6aa2ff;--cS:#f0b04a;--cL:#b585ff;color-scheme:dark}
-        html{scroll-padding-top:env(safe-area-inset-top,0px)}
-        *{box-sizing:border-box}
-        body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
-        header{padding:14px 18px 6px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline}
-        h1{font:600 22px/1.2 Georgia,serif;margin:0}
-        header p{margin:0;color:var(--mute);font-size:13px}
-        .bar{display:flex;gap:10px;align-items:center;padding:4px 18px 10px;flex-wrap:wrap}
-        button,.tab{font:inherit;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:6px 11px;cursor:pointer}
-        button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--cA);outline-offset:2px}
-        .on{background:var(--ink);color:var(--bg)}
-        main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:12px;padding:0 18px 18px}
-        #stage{position:relative;height:72vh;min-height:460px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-        canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
-        .hint{position:absolute;left:12px;bottom:10px;font-size:12px;color:var(--mute);max-width:70%}
-        .leg{position:absolute;right:12px;top:10px;font-size:12px;display:grid;gap:3px}
-        .leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
-        aside{background:var(--panel);border:1px solid var(--line);border-radius:12px;max-height:72vh;min-height:460px;overflow:auto;padding:12px}
-        .tabs{display:flex;gap:6px;margin-bottom:10px}
-        .prog{display:grid;gap:7px;margin-bottom:12px}
-        .prog div{font-size:12px}
-        .track{height:6px;border-radius:3px;background:var(--line);margin-top:3px;overflow:hidden}
-        .fill{height:100%;width:0;transition:width .25s}
-        h2{font:600 18px/1.25 Georgia,serif;margin:0 0 4px}
-        .ea{font-size:11px;font-weight:600;border:1px solid var(--cL);color:var(--cL);border-radius:5px;padding:0 5px;margin-left:6px;white-space:nowrap}
-        .c{display:flex;gap:8px;align-items:flex-start;padding:4px 0}
-        .c input{margin-top:3px}
-        .chips{display:flex;flex-wrap:wrap;gap:5px;margin:4px 0 10px}
-        .chips button{padding:2px 8px;font-size:12px}
-        .lab{font-size:12px;color:var(--mute);margin-top:8px}
-        details{border-top:1px solid var(--line)}
-        details details{margin-left:12px}
-        summary{cursor:pointer;padding:7px 2px;display:flex;justify-content:space-between;gap:8px}
-        .cnt{color:var(--mute);font-size:12px;white-space:nowrap}
-        .bsp{border:0;margin:0 0 4px 26px}.bsp summary{justify-content:flex-start;font-size:12px;color:var(--cA);padding:2px 0}.bsp div{font-size:13px;color:var(--mute);padding:2px 0 6px}
-        @media (max-width:860px){main{grid-template-columns:1fr}#stage{height:58vh;min-height:380px}aside{max-height:none}.hint{max-width:60%}}
-        @media (prefers-reduced-motion:reduce){.fill{transition:none}}
-    </style>
+<meta charset="utf-8">
+<title>Mathe-Abitur Hamburg: Themenlandkarte</title>
+<meta name="claude:search" content="Interaktive 3D-Landkarte aller Mathematik-Abiturthemen (Hamburg, gA und eA). Von der Basis (Zahlen, Terme) bis zu Analysis, Stochastik und Linearer Algebra/Analytischer Geometrie. Drehbares Netz, aufklappbare Kompetenzlisten und eine Abhak-Checkliste für den Lernstand.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header><h1>Mathe-Abitur Hamburg: Themenlandkarte</h1><p>Von der Basis nach oben bis zu Analysis, Stochastik und Linearer Algebra/Analytischer Geometrie</p></header>
-    <div class="bar"><button id="ga" aria-pressed="false">Nur grundlegendes Niveau (gA)</button><button id="reset">Ansicht zurücksetzen</button></div>
-    <main>
-        <div id="stage"><canvas id="cv" aria-label="Drehbares 3D-Netz der Abiturthemen"></canvas>
-        <div class="leg"><span><i style="background:var(--cB)"></i>Basis</span><span><i style="background:var(--cA)"></i>Analysis</span><span><i style="background:var(--cS)"></i>Stochastik</span><span><i style="background:var(--cL)"></i>Lineare Algebra / Geometrie</span></div>
-        <div class="hint">Ziehen = drehen, Scrollen oder Zwicken = zoomen, Klick = Thema. Gestrichelt = nur eA. Der Ring zeigt deinen Lernstand.</div></div>
-        <aside><div class="tabs"><button class="tab on" data-t="d">Thema</button><button class="tab" data-t="t">Alle Themen</button></div>
-        <div class="prog" id="prog"></div><div id="detail"></div><div id="tree" hidden></div></aside>
-    </main>
-    <nav class="footer-nav">
-            <div class="nav-links">
-                <a href="https://ichwillzocken.com/support" class="nav-link">Support</a>
-                <a href="https://ichwillzocken.com/dev" class="nav-link">Developer</a>
-                <a href="https://ichwillzocken.com/docs/Impressum" class="nav-link">Impressum / Datenschutz</a>
-            </div>
-            <footer>© 2026 MISTER G</footer>
-        </nav>
-    <script>
-        let AR={},N=[],M={};
-        const ANG={A:0,S:2.094,L:4.189},KEY="mathe-abi-hh-v1";
-        function init(d){
-        AR=d.bereiche;
-        N=d.themen.map(t=>({id:t.id,name:t.name,st:t.stufe,a:t.bereich,dep:t.baut_auf||[],e:!!t.nur_eA,c:t.kompetenzen.map(k=>({t:k.text,e:(t.nur_eA||k.eA)?1:0,b:k.beispiel||""}))}));
-        M=Object.fromEntries(N.map(n=>[n.id,n]));
-        N.forEach(n=>n.dep.forEach(x=>(M[x].fol=M[x].fol||[]).push(n.id)));
-        const g={};N.forEach(n=>{const k=n.a+n.st;(g[k]=g[k]||[]).push(n)});
-        Object.values(g).forEach(l=>l.forEach((n,i)=>{const t=(i-(l.length-1)/2)*(n.a=="B"?95:88),r=n.a=="B"?0:70+Math.max(0,n.st-3)*18,a=n.a=="B"?0:ANG[n.a];
-        n.p=[r*Math.cos(a)-t*Math.sin(a),n.st*52-208,r*Math.sin(a)+t*Math.cos(a)]}))}
-        const S={yaw:.7,pitch:.3,zoom:1,sel:null,ga:false,tab:"d",done:{}};
-        try{S.done=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
-        const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S.done))}catch(e){}};
-        const $=s=>document.querySelector(s),cv=$("#cv"),ctx=cv.getContext("2d"),css=getComputedStyle(document.documentElement),V=n=>css.getPropertyValue(n).trim();
-        const vis=()=>N.filter(n=>!(S.ga&&n.e));
-        const cnt=n=>{let t=0,d=0;n.c.forEach((c,i)=>{if(S.ga&&c.e)return;t++;if(S.done[n.id+"."+i])d++});return[d,t]};
-        const rel=(id,key,set)=>{(M[id][key]||[]).forEach(x=>{if(!set.has(x)&&!(S.ga&&M[x].e)){set.add(x);rel(x,key,set)}})};
-        let hits=[],anc=new Set,des=new Set;
-        function draw(){
-        const dpr=devicePixelRatio||1,w=cv.clientWidth,h=cv.clientHeight;
-        if(cv.width!=w*dpr||cv.height!=h*dpr){cv.width=w*dpr;cv.height=h*dpr}
-        ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);
-        const cy=Math.cos(S.yaw),sy=Math.sin(S.yaw),cp=Math.cos(S.pitch),sp=Math.sin(S.pitch),sc=Math.min(w,h*1.15)/760*S.zoom,L=vis();
-        L.forEach(n=>{const[x,y,z]=n.p,x1=x*cy-z*sy,z1=x*sy+z*cy,y1=y*cp-z1*sp,z2=y*sp+z1*cp,f=1000/(1000+z2);n.sx=w/2+x1*sc*f;n.sy=h/2-y1*sc*f;n.f=f*sc;n.z=z2});
-        const lit=id=>!S.sel||id==S.sel||anc.has(id)||des.has(id);
-        const ink=V("--ink"),bg=V("--bg");
-        ctx.lineWidth=1;
-        L.forEach(n=>n.dep.forEach(d=>{const m=M[d];if(S.ga&&m.e)return;const on=S.sel&&lit(n.id)&&lit(d)&&(n.id==S.sel||d==S.sel||(anc.has(n.id)||n.id==S.sel)&&(anc.has(d)||d==S.sel)||(des.has(d)||d==S.sel)&&(des.has(n.id)||n.id==S.sel));
-        ctx.globalAlpha=S.sel?(on?.9:.07):.3;ctx.strokeStyle=on?V("--c"+n.a):ink;ctx.lineWidth=on?2:1;
-        ctx.beginPath();ctx.moveTo(m.sx,m.sy);ctx.lineTo(n.sx,n.sy);ctx.stroke();
-        const ang=Math.atan2(n.sy-m.sy,n.sx-m.sx),mx=(m.sx+n.sx)/2,my=(m.sy+n.sy)/2;
-        ctx.beginPath();ctx.moveTo(mx+Math.cos(ang)*6,my+Math.sin(ang)*6);ctx.lineTo(mx-Math.cos(ang-.5)*5,my-Math.sin(ang-.5)*5);ctx.lineTo(mx-Math.cos(ang+.5)*5,my-Math.sin(ang+.5)*5);ctx.closePath();ctx.fillStyle=ctx.strokeStyle;ctx.fill()}));
-        hits=[];
-        [...L].sort((a,b)=>b.z-a.z).forEach(n=>{
-        const r=Math.max(6,11*n.f),col=V("--c"+n.a),[d,t]=cnt(n),fr=t?d/t:0;
-        ctx.globalAlpha=lit(n.id)?1:.15;
-        ctx.beginPath();ctx.arc(n.sx,n.sy,r,0,7);ctx.fillStyle=bg;ctx.fill();
-        ctx.lineWidth=2.5;ctx.strokeStyle=col;ctx.setLineDash(n.e?[4,3]:[]);ctx.stroke();ctx.setLineDash([]);
-        if(fr>0){ctx.beginPath();ctx.moveTo(n.sx,n.sy);ctx.arc(n.sx,n.sy,r-3.5,-1.5708,-1.5708+6.2832*fr);ctx.closePath();ctx.fillStyle=col;ctx.fill()}
-        if(n.id==S.sel){ctx.beginPath();ctx.arc(n.sx,n.sy,r+5,0,7);ctx.lineWidth=2;ctx.strokeStyle=ink;ctx.stroke()}
-        ctx.font="600 "+Math.max(10,Math.min(14,11.5*n.f/sc*sc))+"px system-ui,sans-serif";ctx.textAlign="center";ctx.lineWidth=3;ctx.strokeStyle=bg;ctx.fillStyle=ink;
-        ctx.strokeText(n.name,n.sx,n.sy+r+13);ctx.fillText(n.name,n.sx,n.sy+r+13);
-        hits.push({n,r:r+4})});
-        ctx.globalAlpha=1}
-        const chk=n=>n.c.map((c,i)=>S.ga&&c.e?"":`<div><label class="c"><input type="checkbox" data-k="${n.id}.${i}" ${S.done[n.id+"."+i]?"checked":""}><span>${c.t}</span>${c.e?'<b class="ea">eA</b>':""}</label>${c.b?`<details class="bsp"><summary>Beispiel</summary><div>${c.b}</div></details>`:""}</div>`).join("");
-        const chips=l=>l.filter(i=>!(S.ga&&M[i].e)).map(i=>`<button data-go="${i}">${M[i].name}</button>`).join("")||'<span class="cnt">keine</span>';
-        function renderDetail(){
-        const n=M[S.sel],el=$("#detail");
-        if(!n){el.innerHTML='<p class="lab">Klicke im Netz ein Thema an. Dann siehst du, was du vorher können musst (nach unten) und worauf es aufbaut (nach oben).</p>';return}
-        el.innerHTML=`<h2 style="color:var(--c${n.a})">${n.name}${n.e?'<b class="ea">nur eA</b>':""}</h2><div class="cnt">${AR[n.a]} · <span data-cnt="${n.id}"></span> Kompetenzen</div>
-        <div class="lab">Das musst du vorher können</div><div class="chips">${chips(n.dep)}</div>
-        <div class="lab">Darauf baut auf</div><div class="chips">${chips(n.fol||[])}</div>
-        <div class="lab">Ich kann …</div>${chk(n)}`}
-        function renderTree(){
-        $("#tree").innerHTML=Object.keys(AR).map(a=>`<details><summary><b style="color:var(--c${a})">${AR[a]}</b><span class="cnt" data-ar="${a}"></span></summary>${vis().filter(n=>n.a==a).sort((x,y)=>x.st-y.st).map(n=>`<details><summary data-sel="${n.id}"><span>${n.name}${n.e?'<b class="ea">eA</b>':""}</span><span class="cnt" data-cnt="${n.id}"></span></summary>${chk(n)}</details>`).join("")}</details>`).join("")}
-        function counts(){
-        document.querySelectorAll("[data-cnt]").forEach(e=>{const[d,t]=cnt(M[e.dataset.cnt]);e.textContent=d+"/"+t});
-        let html="";
-        Object.keys(AR).forEach(a=>{let d=0,t=0;vis().filter(n=>n.a==a).forEach(n=>{const c=cnt(n);d+=c[0];t+=c[1]});
-        document.querySelectorAll('[data-ar="'+a+'"]').forEach(e=>e.textContent=d+"/"+t);
-        html+=`<div>${AR[a]}: ${d} von ${t}<div class="track"><div class="fill" style="width:${t?100*d/t:0}%;background:var(--c${a})"></div></div></div>`});
-        $("#prog").innerHTML=html}
-        function select(id){S.sel=id;anc=new Set;des=new Set;if(id){rel(id,"dep",anc);rel(id,"fol",des);anc.size||0}
-        renderDetail();counts();draw()}
-        function tab(t){S.tab=t;document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b.dataset.t==t));$("#detail").hidden=t!="d";$("#tree").hidden=t!="t"}
-        function all(){if(S.sel&&S.ga&&M[S.sel].e)S.sel=null;select(S.sel);renderTree();counts()}
-        document.addEventListener("change",e=>{const k=e.target.dataset&&e.target.dataset.k;if(!k)return;
-        if(e.target.checked)S.done[k]=1;else delete S.done[k];save();
-        document.querySelectorAll('[data-k="'+k+'"]').forEach(x=>x.checked=e.target.checked);counts();draw()});
-        document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g){select(g.dataset.go);tab("d")}
-        const s=e.target.closest("[data-sel]");if(s)select(s.dataset.sel);
-        const t=e.target.closest(".tab");if(t)tab(t.dataset.t)});
-        $("#ga").onclick=e=>{S.ga=!S.ga;e.target.classList.toggle("on",S.ga);e.target.setAttribute("aria-pressed",S.ga);all()};
-        $("#reset").onclick=()=>{S.yaw=.7;S.pitch=.3;S.zoom=1;draw()};
-        const P=new Map;let moved=0,pd=0;
-        cv.addEventListener("pointerdown",e=>{cv.setPointerCapture(e.pointerId);P.set(e.pointerId,[e.clientX,e.clientY]);moved=0;if(P.size==2){const[a,b]=[...P.values()];pd=Math.hypot(a[0]-b[0],a[1]-b[1])}});
-        cv.addEventListener("pointermove",e=>{if(!P.has(e.pointerId))return;const o=P.get(e.pointerId),dx=e.clientX-o[0],dy=e.clientY-o[1];P.set(e.pointerId,[e.clientX,e.clientY]);
-        if(P.size==2){const[a,b]=[...P.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pd)S.zoom=Math.min(2.6,Math.max(.5,S.zoom*d/pd));pd=d;moved=9}
-        else{moved+=Math.abs(dx)+Math.abs(dy);S.yaw+=dx*.008;S.pitch=Math.min(1.3,Math.max(-.3,S.pitch+dy*.006))}draw()});
-        cv.addEventListener("pointerup",e=>{P.delete(e.pointerId);if(moved<5&&!P.size){const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
-        const h=hits.filter(h=>Math.hypot(h.n.sx-x,h.n.sy-y)<h.r).sort((a,b)=>a.n.z-b.n.z)[0];select(h?h.n.id:null);if(h)tab("d")}});
-        cv.addEventListener("pointercancel",e=>P.delete(e.pointerId));
-        cv.addEventListener("wheel",e=>{e.preventDefault();S.zoom=Math.min(2.6,Math.max(.5,S.zoom*Math.exp(-e.deltaY*.001)));draw()},{passive:false});
-        new ResizeObserver(draw).observe(cv);matchMedia("(prefers-color-scheme:dark)").addEventListener("change",draw);
-        fetch("themen.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{init(d);all()}).catch(()=>{$("#detail").innerHTML='<p class="lab">Die Datei themen.json konnte nicht geladen werden. Bitte die Seite über einen Webserver öffnen (nicht per Doppelklick) und prüfen, ob die JSON-Datei gültig ist.</p>'});
-    </script>
+<header><div class="eyebrow">Missionskontrolle Mathematik · Hamburg</div><h1>Mathe-Abitur: Themenlandkarte</h1><p>Von der Basis nach oben bis zu Analysis, Stochastik und Linearer Algebra/Analytischer Geometrie</p></header>
+<div class="bar"><button id="ga" aria-pressed="false">Nur grundlegendes Niveau (gA)</button><button id="reset">Ansicht zurücksetzen</button><button id="todo-btn" aria-pressed="false">Zeig mir, was zu tun ist</button><button id="prn">Checkliste drucken</button><span class="seg" aria-label="Wahlpflichtmodul"><button class="wb on" data-w="">Beide Wahlmodule</button><button class="wb" data-w="6">Modul 6: Geometrie</button><button class="wb" data-w="7">Modul 7: Matrizen</button></span><span class="seg"><button class="jb on" data-j="">Alle Stufen</button><button class="jb" data-j="0">Grundlagen</button><button class="jb" data-j="1">Studienstufe 1</button><button class="jb" data-j="2">Studienstufe 2</button></span></div>
+<main>
+<div class="pod"><div class="cap"><span class="led"></span><span>Inkubator MATH-01</span><span class="led o"></span></div>
+<div id="stage"><canvas id="cv" aria-label="Drehbares 3D-Netz der Abiturthemen"></canvas>
+<div class="leg"><span><i style="background:var(--cB)"></i>Basis</span><span><i style="background:var(--cA)"></i>Analysis</span><span><i style="background:var(--cS)"></i>Stochastik</span><span><i style="background:var(--cL)"></i>Lineare Algebra / Geometrie</span><span><i style="border:2px solid var(--accent);background:transparent"></i>pulsiert: nächster Schritt</span><span><i style="background:var(--lv1)"></i>! erst festigen</span></div>
+<div class="hint">Ziehen = drehen, Scrollen oder Zwicken = zoomen, Klick = Thema. Gestrichelt = nur eA. Die Füllung zeigt deine Einschätzung (rot unsicher, gelb geht so, grün sicher).</div></div>
+<div class="cap low"><span>Probe: Abitur Hamburg</span><span id="pct">Lernstand 0 %</span></div></div>
+<aside><div class="tabs"><button class="tab on" data-t="d">Thema</button><button class="tab" data-t="t">Alle Themen</button><button class="tab" data-t="n">Als Nächstes</button></div>
+<div class="prog" id="prog"></div><div id="todo"></div><div id="detail"></div><div id="tree" hidden></div><div id="next" hidden></div></aside>
+</main>
+<div id="print"></div>
+<nav class="footer-nav">
+    <div class="nav-links">
+        <a href="https://ichwillzocken.com/support" class="nav-link">Support</a>
+        <a href="https://ichwillzocken.com/dev" class="nav-link">Developer</a>
+        <a href="https://ichwillzocken.com/docs/Impressum" class="nav-link">Impressum / Datenschutz</a>
+    </div>
+    <footer>© 2026 MISTER G</footer>
+</nav>
+<script src="script.js"></script>
 </body>
 </html>

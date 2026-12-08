@@ -1,0 +1,104 @@
+{
+ "hinweis": "Themen aus Version 1, die im Studienstufe-Entwurf nicht vorkommen. Bei Bedarf in themen.json zurückkopieren.",
+ "themen": [
+  {
+   "id": "dgl",
+   "name": "Wachstumsmodelle und Differenzialgleichungen",
+   "stufe": 8,
+   "bereich": "A",
+   "baut_auf": [
+    "expl",
+    "int"
+   ],
+   "nur_eA": true,
+   "kompetenzen": [
+    {
+     "text": "Exponentielles und beschränktes Wachstum",
+     "beispiel": ""
+    },
+    {
+     "text": "Logistisches Wachstum",
+     "beispiel": ""
+    },
+    {
+     "text": "Lösung einer Differenzialgleichung nachweisen",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "konf",
+   "name": "Prognose- und Konfidenzintervalle",
+   "stufe": 8,
+   "bereich": "S",
+   "baut_auf": [
+    "bin",
+    "norm"
+   ],
+   "nur_eA": true,
+   "kompetenzen": [
+    {
+     "text": "Prognoseintervall für relative Häufigkeiten",
+     "beispiel": ""
+    },
+    {
+     "text": "Konfidenzintervall deuten",
+     "beispiel": ""
+    },
+    {
+     "text": "Stichprobenumfang bestimmen",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "koerp",
+   "name": "Körper und Anwendungen",
+   "stufe": 8,
+   "bereich": "L",
+   "baut_auf": [
+    "eb"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Dreiecks- und Parallelogrammfläche",
+     "beispiel": ""
+    },
+    {
+     "text": "Volumen von Pyramide und Prisma",
+     "beispiel": ""
+    },
+    {
+     "text": "Modellieren (Dächer, Schatten, Flugbahnen)",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "abb",
+   "name": "Abbildungen mit Matrizen",
+   "stufe": 6,
+   "bereich": "L",
+   "baut_auf": [
+    "mat",
+    "vek"
+   ],
+   "nur_eA": true,
+   "kompetenzen": [
+    {
+     "text": "Verschiebung, Streckung, Drehung",
+     "beispiel": ""
+    },
+    {
+     "text": "Abbildungsmatrix aufstellen",
+     "beispiel": ""
+    },
+    {
+     "text": "Fixpunkte",
+     "beispiel": ""
+    }
+   ]
+  }
+ ]
+}

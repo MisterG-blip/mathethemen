@@ -1,15 +1,49 @@
 {
+ "version": 3,
+ "titel": "Mathematik Abitur Hamburg – Themenlandkarte",
+ "status": "Zusammenführung: Netzstruktur (stufe) aus Version 1, Kompetenzen und Module aus dem Studienstufe-Entwurf; fachlich zu prüfen",
+ "quelle": {
+  "titel": "Bildungsplan Studienstufe Mathematik",
+  "herausgeber": "Freie und Hansestadt Hamburg",
+  "jahr": 2022,
+  "datei": "mathematik-gyo-2022-data.pdf",
+  "hinweis": "Die Kompetenzformulierungen sind teilweise in kleinere, überprüfbare Teilkompetenzen zerlegt. Die inhaltliche Zuordnung folgt den Modulen des Bildungsplans."
+ },
  "bereiche": {
   "B": "Basis",
   "A": "Analysis",
   "S": "Stochastik",
   "L": "Lineare Algebra / Analytische Geometrie"
  },
+ "jahre": {
+  "0": "Grundlagen / vorausgesetztes Wissen",
+  "1": "Studienstufe 1",
+  "2": "Studienstufe 2"
+ },
+ "struktur": {
+  "studienstufe_1": [
+   "1.1",
+   "1.2",
+   "2",
+   "3"
+  ],
+  "studienstufe_2": [
+   "4",
+   "5",
+   "6 oder 7"
+  ],
+  "hinweise": [
+   "Modul 1.2 kann vor Modul 4 unterrichtet werden.",
+   "Die Binomialverteilung aus Modul 5 kann bereits im Anschluss an Modul 2 behandelt werden.",
+   "Die Module 6 und 7 sind Wahlpflichtmodule."
+  ]
+ },
  "themen": [
   {
    "id": "zahl",
    "name": "Zahlbereiche",
    "stufe": 0,
+   "jahr": 0,
    "bereich": "B",
    "baut_auf": [],
    "nur_eA": false,
@@ -36,6 +70,7 @@
    "id": "rech",
    "name": "Rechnen und Bruchrechnung",
    "stufe": 1,
+   "jahr": 0,
    "bereich": "B",
    "baut_auf": [
     "zahl"
@@ -64,6 +99,7 @@
    "id": "geo",
    "name": "Geometrie der Sekundarstufe I",
    "stufe": 1,
+   "jahr": 0,
    "bereich": "B",
    "baut_auf": [
     "zahl"
@@ -85,6 +121,18 @@
     {
      "text": "Sinus, Kosinus, Tangens im Dreieck",
      "beispiel": ""
+    },
+    {
+     "text": "Punkte in zweidimensionalen Koordinatensystemen eintragen und ablesen",
+     "beispiel": ""
+    },
+    {
+     "text": "Abstände im Koordinatensystem bestimmen",
+     "beispiel": ""
+    },
+    {
+     "text": "Einfache geometrische Objekte koordinatisieren",
+     "beispiel": ""
     }
    ]
   },
@@ -92,6 +140,7 @@
    "id": "term",
    "name": "Terme und Gleichungen",
    "stufe": 2,
+   "jahr": 0,
    "bereich": "B",
    "baut_auf": [
     "rech"
@@ -99,12 +148,12 @@
    "nur_eA": false,
    "kompetenzen": [
     {
-     "text": "Terme umformen, binomische Formeln",
+     "text": "Terme umformen, zusammenfassen und vereinfachen",
      "beispiel": ""
     },
     {
-     "text": "Ausklammern, Faktorisieren",
-     "beispiel": ""
+     "text": "distributiv Gesetz: Ausklammern, Faktorisieren",
+     "beispiel": "a(b+c)=ab+ac"
     },
     {
      "text": "Lineare und quadratische Gleichungen (pq-Formel)",
@@ -124,6 +173,7 @@
    "id": "fkt",
    "name": "Funktionen und Transformationen",
    "stufe": 3,
+   "jahr": 0,
    "bereich": "A",
    "baut_auf": [
     "term"
@@ -147,7 +197,7 @@
      "beispiel": ""
     },
     {
-     "text": "Symmetrie (gerade/ungerade)",
+     "text": "Symmetrie (achsensym. / punktsym.)",
      "beispiel": ""
     },
     {
@@ -157,345 +207,10 @@
    ]
   },
   {
-   "id": "ganz",
-   "name": "Ganzrationale Funktionen",
-   "stufe": 4,
-   "bereich": "A",
-   "baut_auf": [
-    "fkt"
-   ],
-   "nur_eA": false,
-   "kompetenzen": [
-    {
-     "text": "Grad und Verhalten im Unendlichen",
-     "beispiel": ""
-    },
-    {
-     "text": "Nullstellen und Linearfaktoren",
-     "beispiel": ""
-    },
-    {
-     "text": "Polynomdivision",
-     "beispiel": ""
-    },
-    {
-     "text": "Funktionsterm aus Bedingungen bestimmen",
-     "beispiel": ""
-    }
-   ]
-  },
-  {
-   "id": "expl",
-   "name": "Exponential- und Logarithmusfunktion",
-   "stufe": 4,
-   "bereich": "A",
-   "baut_auf": [
-    "fkt",
-    "rech"
-   ],
-   "nur_eA": false,
-   "kompetenzen": [
-    {
-     "text": "Funktion e^x und Basis e",
-     "beispiel": ""
-    },
-    {
-     "text": "Logarithmus als Umkehrfunktion",
-     "beispiel": ""
-    },
-    {
-     "text": "Exponentialgleichungen lösen",
-     "beispiel": ""
-    },
-    {
-     "text": "Wachstums- und Zerfallsprozesse",
-     "beispiel": ""
-    }
-   ]
-  },
-  {
-   "id": "trig",
-   "name": "Trigonometrische Funktionen",
-   "stufe": 4,
-   "bereich": "A",
-   "baut_auf": [
-    "fkt",
-    "geo"
-   ],
-   "nur_eA": false,
-   "kompetenzen": [
-    {
-     "text": "Bogenmaß",
-     "beispiel": ""
-    },
-    {
-     "text": "Graphen von sin und cos",
-     "beispiel": ""
-    },
-    {
-     "text": "Amplitude, Periode, Verschiebung",
-     "beispiel": ""
-    },
-    {
-     "text": "Trigonometrische Gleichungen",
-     "beispiel": ""
-    }
-   ]
-  },
-  {
-   "id": "grenz",
-   "name": "Grenzwerte und Stetigkeit",
-   "stufe": 5,
-   "bereich": "A",
-   "baut_auf": [
-    "ganz",
-    "expl"
-   ],
-   "nur_eA": false,
-   "kompetenzen": [
-    {
-     "text": "Verhalten für x gegen ±∞",
-     "beispiel": ""
-    },
-    {
-     "text": "Grenzwert an einer Stelle",
-     "beispiel": ""
-    },
-    {
-     "text": "Stetigkeit",
-     "beispiel": ""
-    },
-    {
-     "text": "Asymptoten bestimmen",
-     "beispiel": ""
-    }
-   ]
-  },
-  {
-   "id": "diff",
-   "name": "Ableitung: Begriff",
-   "stufe": 5,
-   "bereich": "A",
-   "baut_auf": [
-    "grenz"
-   ],
-   "nur_eA": false,
-   "kompetenzen": [
-    {
-     "text": "Mittlere und lokale Änderungsrate",
-     "beispiel": ""
-    },
-    {
-     "text": "Differenzenquotient zum Differenzialquotient",
-     "beispiel": ""
-    },
-    {
-     "text": "Tangentensteigung",
-     "beispiel": ""
-    },
-    {
-     "text": "Ableitungsfunktion",
-     "beispiel": ""
-    },
-    {
-     "text": "Differenzierbarkeit",
-     "beispiel": ""
-    }
-   ]
-  },
-  {
-   "id": "regel",
-   "name": "Ableitungsregeln",
-   "stufe": 6,
-   "bereich": "A",
-   "baut_auf": [
-    "diff"
-   ],
-   "nur_eA": false,
-   "kompetenzen": [
-    {
-     "text": "Potenz-, Faktor-, Summenregel",
-     "beispiel": ""
-    },
-    {
-     "text": "Ableitung von e^x, ln x, sin x, cos x",
-     "beispiel": ""
-    },
-    {
-     "text": "Produktregel",
-     "beispiel": ""
-    },
-    {
-     "text": "Kettenregel",
-     "beispiel": "f(x) = (3x + 1)². Äußere Funktion u² (Ableitung 2u), innere Funktion 3x + 1 (Ableitung 3). Also f′(x) = 2(3x + 1)·3 = 6(3x + 1)."
-    },
-    {
-     "text": "Quotientenregel",
-     "eA": true,
-     "beispiel": ""
-    }
-   ]
-  },
-  {
-   "id": "kurve",
-   "name": "Kurvendiskussion",
-   "stufe": 7,
-   "bereich": "A",
-   "baut_auf": [
-    "regel"
-   ],
-   "nur_eA": false,
-   "kompetenzen": [
-    {
-     "text": "Monotonie und Extremstellen",
-     "beispiel": ""
-    },
-    {
-     "text": "Krümmung und Wendestellen",
-     "beispiel": ""
-    },
-    {
-     "text": "Notwendige und hinreichende Bedingungen",
-     "beispiel": ""
-    },
-    {
-     "text": "Randextrema",
-     "beispiel": ""
-    },
-    {
-     "text": "Graph skizzieren",
-     "beispiel": ""
-    },
-    {
-     "text": "Zusammenhang f, f′, f″ am Graphen",
-     "beispiel": ""
-    }
-   ]
-  },
-  {
-   "id": "int",
-   "name": "Integral: Stammfunktion und Hauptsatz",
-   "stufe": 7,
-   "bereich": "A",
-   "baut_auf": [
-    "regel"
-   ],
-   "nur_eA": false,
-   "kompetenzen": [
-    {
-     "text": "Rekonstruktion von Beständen",
-     "beispiel": ""
-    },
-    {
-     "text": "Flächenbilanz (orientierter Flächeninhalt)",
-     "beispiel": ""
-    },
-    {
-     "text": "Stammfunktionen bilden",
-     "beispiel": ""
-    },
-    {
-     "text": "Hauptsatz der Differenzial- und Integralrechnung",
-     "beispiel": ""
-    },
-    {
-     "text": "Lineare Substitution",
-     "beispiel": ""
-    }
-   ]
-  },
-  {
-   "id": "opt",
-   "name": "Optimierung und Modellierung",
-   "stufe": 8,
-   "bereich": "A",
-   "baut_auf": [
-    "kurve"
-   ],
-   "nur_eA": false,
-   "kompetenzen": [
-    {
-     "text": "Extremwertaufgaben mit Nebenbedingung",
-     "beispiel": ""
-    },
-    {
-     "text": "Tangente und Normale",
-     "beispiel": ""
-    },
-    {
-     "text": "Modellieren mit Funktionen",
-     "beispiel": ""
-    },
-    {
-     "text": "Funktionenscharen und Ortskurven",
-     "eA": true,
-     "beispiel": ""
-    }
-   ]
-  },
-  {
-   "id": "intan",
-   "name": "Integral: Anwendungen",
-   "stufe": 8,
-   "bereich": "A",
-   "baut_auf": [
-    "int"
-   ],
-   "nur_eA": false,
-   "kompetenzen": [
-    {
-     "text": "Flächeninhalt zwischen Graphen",
-     "beispiel": ""
-    },
-    {
-     "text": "Mittelwert einer Funktion",
-     "beispiel": ""
-    },
-    {
-     "text": "Zu- und Abflussprobleme",
-     "beispiel": ""
-    },
-    {
-     "text": "Uneigentliche Integrale",
-     "eA": true,
-     "beispiel": ""
-    },
-    {
-     "text": "Rotationsvolumen",
-     "eA": true,
-     "beispiel": ""
-    }
-   ]
-  },
-  {
-   "id": "dgl",
-   "name": "Wachstumsmodelle und Differenzialgleichungen",
-   "stufe": 8,
-   "bereich": "A",
-   "baut_auf": [
-    "expl",
-    "int"
-   ],
-   "nur_eA": true,
-   "kompetenzen": [
-    {
-     "text": "Exponentielles und beschränktes Wachstum",
-     "beispiel": ""
-    },
-    {
-     "text": "Logistisches Wachstum",
-     "beispiel": ""
-    },
-    {
-     "text": "Lösung einer Differenzialgleichung nachweisen",
-     "beispiel": ""
-    }
-   ]
-  },
-  {
    "id": "sdat",
    "name": "Daten und Zufall: Grundlagen",
    "stufe": 2,
+   "jahr": 0,
    "bereich": "S",
    "baut_auf": [
     "zahl"
@@ -517,57 +232,631 @@
     {
      "text": "Zählen: n!, Binomialkoeffizient",
      "beispiel": ""
+    },
+    {
+     "text": "Daten tabellarisch und grafisch darstellen",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "ganz",
+   "name": "Funktionstypen: ganzrational, gebrochen-rational, Wurzel",
+   "stufe": 4,
+   "jahr": 1,
+   "bereich": "A",
+   "modul": "1.1",
+   "modulname": "Von der Änderungsrate zum Bestand",
+   "baut_auf": [
+    "fkt"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Ganzrationale Funktionen darstellen und in Sachzusammenhängen anwenden",
+     "beispiel": ""
+    },
+    {
+     "text": "Einfache gebrochen-rationale Funktionen darstellen und anwenden",
+     "beispiel": ""
+    },
+    {
+     "text": "Einfache Wurzelfunktionen darstellen und anwenden",
+     "beispiel": ""
+    },
+    {
+     "text": "Definitionsbereich und Wertebereich bestimmen und im Kontext deuten",
+     "beispiel": ""
+    },
+    {
+     "text": "Auswirkungen von Parameteränderungen auf den Graphen beschreiben",
+     "beispiel": ""
+    },
+    {
+     "text": "Funktionale Modelle erstellen, interpretieren und beurteilen",
+     "beispiel": ""
+    },
+    {
+     "text": "Achsensymmetrie zur y-Achse und Punktsymmetrie zum Ursprung an Funktionstermen erkennen",
+     "beispiel": ""
+    },
+    {
+     "text": "Im erhöhten Anforderungsniveau Symmetrie rechnerisch mithilfe von f(x)=f(-x) bzw. f(x)=-f(-x) nachweisen",
+     "eA": true,
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "gleich",
+   "name": "Gleichungen in funktionalen Zusammenhängen",
+   "stufe": 4,
+   "jahr": 1,
+   "bereich": "A",
+   "modul": "1.1",
+   "modulname": "Von der Änderungsrate zum Bestand",
+   "baut_auf": [
+    "term"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Koeffizienten ganzrationaler Funktionen mithilfe linearer Gleichungssysteme bestimmen (Steckbriefaufgaben)",
+     "beispiel": ""
+    },
+    {
+     "text": "Quadratische Gleichungen mit geeigneten Verfahren lösen",
+     "beispiel": ""
+    },
+    {
+     "text": "Grundlegende algebraische Umformungen zum Lösen von Gleichungen nutzen",
+     "beispiel": ""
+    },
+    {
+     "text": "Gleichungen tabellarisch lösen",
+     "beispiel": ""
+    },
+    {
+     "text": "Gleichungen graphisch lösen",
+     "beispiel": ""
+    },
+    {
+     "text": "Biquadratische Gleichungen durch Substitution lösen",
+     "beispiel": ""
+    },
+    {
+     "text": "Gleichungen in Abhängigkeit von Parametern lösen",
+     "eA": true,
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "grenz",
+   "name": "Grenzverhalten, Asymptoten, Stetigkeit",
+   "stufe": 5,
+   "jahr": 1,
+   "bereich": "A",
+   "modul": "1.1",
+   "modulname": "Von der Änderungsrate zum Bestand",
+   "baut_auf": [
+    "ganz"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Verhalten ganzrationaler und einfacher gebrochen-rationaler Funktionen im Unendlichen beschreiben",
+     "beispiel": ""
+    },
+    {
+     "text": "Senkrechte und waagerechte Asymptoten bestimmen",
+     "beispiel": ""
+    },
+    {
+     "text": "Abschnittsweise definierte Funktionen auf Sprung- und Knickfreiheit untersuchen",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "diff",
+   "name": "Änderungsrate und Ableitung",
+   "stufe": 5,
+   "jahr": 1,
+   "bereich": "A",
+   "modul": "1.1",
+   "modulname": "Von der Änderungsrate zum Bestand",
+   "baut_auf": [
+    "grenz"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Mittlere Änderungsrate in Sachzusammenhängen interpretieren",
+     "beispiel": ""
+    },
+    {
+     "text": "Mittlere Änderungsrate als Sekantensteigung deuten",
+     "beispiel": ""
+    },
+    {
+     "text": "Annäherung der mittleren an die lokale Änderungsrate beschreiben",
+     "beispiel": ""
+    },
+    {
+     "text": "Lokale Änderungsrate in Sachzusammenhängen interpretieren",
+     "beispiel": ""
+    },
+    {
+     "text": "Lokale Änderungsrate als Tangentensteigung deuten",
+     "beispiel": ""
+    },
+    {
+     "text": "Tangentensteigung an Beispielen mithilfe des Grenzwerts des Differenzenquotienten berechnen",
+     "beispiel": ""
+    },
+    {
+     "text": "Ableitungsfunktion als Funktion der lokalen Änderungsraten beschreiben",
+     "beispiel": ""
+    },
+    {
+     "text": "Tangentialgleichung aufstellen",
+     "beispiel": ""
+    },
+    {
+     "text": "Steigungswinkel mithilfe des Tangens berechnen",
+     "beispiel": ""
+    },
+    {
+     "text": "Graphen der Ableitungsfunktion aus dem Graphen einer Funktion herleiten",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "regel",
+   "name": "Ableitungsregeln",
+   "stufe": 6,
+   "jahr": 1,
+   "bereich": "A",
+   "modul": "1.1",
+   "modulname": "Von der Änderungsrate zum Bestand",
+   "baut_auf": [
+    "diff"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Ableitungsregeln: Potenz-, Faktor- und Summenregel anwenden",
+     "beispiel": ""
+    },
+    {
+     "text": "Höhere Ableitungen bestimmen",
+     "beispiel": ""
+    },
+    {
+     "text": "Produktregel und Kettenregel anwenden",
+     "beispiel": "f(x) = (3x + 1)². Äußere Funktion u² (Ableitung 2u), innere Funktion 3x + 1 (Ableitung 3). Also f′(x) = 2(3x + 1)·3 = 6(3x + 1)."
+    }
+   ]
+  },
+  {
+   "id": "kurve",
+   "name": "Kurvenverhalten",
+   "stufe": 7,
+   "jahr": 1,
+   "bereich": "A",
+   "modul": "1.1",
+   "modulname": "Von der Änderungsrate zum Bestand",
+   "baut_auf": [
+    "regel"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Monotonie mithilfe der Ableitungsfunktion untersuchen",
+     "beispiel": ""
+    },
+    {
+     "text": "Lokale Extremstellen mithilfe der ersten und zweiten Ableitung bestimmen und klassifizieren",
+     "beispiel": ""
+    },
+    {
+     "text": "Das Vorzeichenwechselkriterium zur Untersuchung lokaler Extrema nutzen",
+     "beispiel": ""
+    },
+    {
+     "text": "Wendepunkte mithilfe der zweiten und dritten Ableitung bestimmen",
+     "beispiel": ""
+    },
+    {
+     "text": "Krümmungsverhalten von Funktionen untersuchen",
+     "beispiel": ""
+    },
+    {
+     "text": "Lokale und globale Extrema unterscheiden",
+     "eA": true,
+     "beispiel": ""
+    },
+    {
+     "text": "Ableitung mithilfe der Approximation durch lineare Funktionen deuten",
+     "eA": true,
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "int",
+   "name": "Integral: Bestand, Stammfunktion, Hauptsatz",
+   "stufe": 7,
+   "jahr": 1,
+   "bereich": "A",
+   "modul": "1.1",
+   "modulname": "Von der Änderungsrate zum Bestand",
+   "baut_auf": [
+    "regel"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Flächeninhalte unter Funktionsgraphen als Bestandsänderungen in Sachzusammenhängen interpretieren",
+     "beispiel": ""
+    },
+    {
+     "text": "Flächeninhalte unter Funktionsgraphen abschätzen",
+     "beispiel": ""
+    },
+    {
+     "text": "Flächeninhalte mithilfe von Unter- und Obersummen näherungsweise bestimmen",
+     "beispiel": ""
+    },
+    {
+     "text": "Den Übergang von Unter- und Obersummen zum bestimmten Integral beschreiben",
+     "beispiel": ""
+    },
+    {
+     "text": "Bestimmte Integrale als Bestandsänderungen interpretieren",
+     "beispiel": ""
+    },
+    {
+     "text": "Stammfunktionen bestimmen",
+     "beispiel": ""
+    },
+    {
+     "text": "Den Zusammenhang zwischen Ableitung und Integralfunktion nutzen",
+     "beispiel": ""
+    },
+    {
+     "text": "Den Hauptsatz der Differential- und Integralrechnung anwenden",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "opt",
+   "name": "Optimierung und Funktionenscharen",
+   "stufe": 8,
+   "jahr": 1,
+   "bereich": "A",
+   "modul": "1.1",
+   "modulname": "Von der Änderungsrate zum Bestand",
+   "baut_auf": [
+    "kurve"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Strategien zum Lösen von Optimierungsproblemen entwickeln und umsetzen",
+     "beispiel": ""
+    },
+    {
+     "text": "Nullstellen, Extrem- und Wendepunkte von Funktionsscharen parameterabhängig bestimmen",
+     "eA": true,
+     "beispiel": ""
+    },
+    {
+     "text": "Einfache Fallunterscheidungen bei Funktionsscharen durchführen",
+     "eA": true,
+     "beispiel": ""
+    },
+    {
+     "text": "Funktionsscharen in Sachzusammenhängen nutzen",
+     "eA": true,
+     "beispiel": ""
+    },
+    {
+     "text": "Extremwertprobleme mit Nebenbedingungen bearbeiten",
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "intan",
+   "name": "Integral: Anwendungen",
+   "stufe": 8,
+   "jahr": 1,
+   "bereich": "A",
+   "modul": "1.1",
+   "modulname": "Von der Änderungsrate zum Bestand",
+   "baut_auf": [
+    "int"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Flächeninhalte und Flächenbilanzen in Sachzusammenhängen deuten",
+     "beispiel": ""
+    },
+    {
+     "text": "Mittelwert einer Funktion bestimmen und interpretieren",
+     "beispiel": ""
+    },
+    {
+     "text": "Rotationsvolumen bestimmen",
+     "eA": true,
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "trig",
+   "name": "Sinus- und Kosinusfunktionen",
+   "stufe": 8,
+   "jahr": 1,
+   "bereich": "A",
+   "modul": "1.2",
+   "modulname": "Von der Änderungsrate zum Bestand – trigonometrische Funktionen",
+   "baut_auf": [
+    "fkt",
+    "geo",
+    "regel",
+    "int"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Winkel im Bogenmaß verstehen und verwenden",
+     "beispiel": ""
+    },
+    {
+     "text": "Funktionen der Form a·sin(bx+c)+d und a·cos(bx+c)+d darstellen und anwenden",
+     "beispiel": ""
+    },
+    {
+     "text": "Besonderheiten von Sinus- und Kosinusfunktionen in Sachzusammenhängen nutzen",
+     "beispiel": ""
+    },
+    {
+     "text": "Auswirkungen von Parameteränderungen auf Graphen beschreiben",
+     "beispiel": ""
+    },
+    {
+     "text": "Modelle mit Sinus- und Kosinusfunktionen erstellen, interpretieren und beurteilen",
+     "beispiel": ""
+    },
+    {
+     "text": "Achsensymmetrie und Punktsymmetrie an Sinus- und Kosinusfunktionen erkennen und nutzen",
+     "beispiel": ""
+    },
+    {
+     "text": "Ableitungen der Sinus- und Kosinusfunktion kennen und nutzen",
+     "beispiel": ""
+    },
+    {
+     "text": "Stammfunktionen der Sinus- und Kosinusfunktion bestimmen",
+     "beispiel": ""
+    },
+    {
+     "text": "Flächeninhalte und bestimmte Integrale bei Sinus- und Kosinusfunktionen deuten und berechnen",
+     "beispiel": ""
+    },
+    {
+     "text": "Funktionsscharen mit Sinus- und Kosinusfunktionen in Sachzusammenhängen nutzen",
+     "eA": true,
+     "beispiel": ""
+    },
+    {
+     "text": "Verkettungen und Verknüpfungen mit Funktionen aus Modul 1.1 untersuchen",
+     "eA": true,
+     "beispiel": ""
+    },
+    {
+     "text": "Nullstellen, Extrem- und Wendepunkte von trigonometrischen Funktionsscharen parameterabhängig bestimmen",
+     "eA": true,
+     "beispiel": ""
+    },
+    {
+     "text": "Einfache Fallunterscheidungen bei trigonometrischen Funktionsscharen durchführen",
+     "eA": true,
+     "beispiel": ""
+    }
+   ]
+  },
+  {
+   "id": "expl",
+   "name": "Exponentialfunktionen und natürlicher Logarithmus",
+   "stufe": 8,
+   "jahr": 2,
+   "bereich": "A",
+   "modul": "4",
+   "modulname": "Änderungsraten und Bestände",
+   "baut_auf": [
+    "fkt",
+    "rech",
+    "regel",
+    "int"
+   ],
+   "nur_eA": false,
+   "kompetenzen": [
+    {
+     "text": "Wachstums- und Veränderungsprozesse mithilfe von e-Funktionen mit linearen Exponenten modellieren",
+     "beispiel": ""
+    },
+    {
+     "text": "Graphen von e-Funktionen darstellen und ihren prinzipiellen Verlauf beschreiben",
+     "beispiel": ""
+    },
+    {
+     "text": "Asymptotisches Verhalten von e-Funktionen beschreiben",
+     "beispiel": ""
+    },
+    {
+     "text": "Die Eulersche Zahl e mithilfe digitaler Mathematikwerkzeuge bestimmen",
+     "beispiel": ""
+    },
+    {
+     "text": "Parameteränderungen und ihre Auswirkungen auf den Graphen beschreiben",
+     "beispiel": ""
+    },
+    {
+     "text": "Modelle mit e-Funktionen erstellen, interpretieren und beurteilen",
+     "beispiel": ""
+    },
+    {
+     "text": "Funktionswerte von e-Funktionen berechnen",
+     "beispiel": ""
+    },
+    {
+     "text": "Umgekehrte Fragestellungen mithilfe des natürlichen Logarithmus lösen",
+     "beispiel": ""
+    },
+    {
+     "text": "Ergebnisse in Anwendungskontexten interpretieren",
+     "beispiel": ""
+    },
+    {
+     "text": "Ableitungsfunktionen der e-Funktion und ihrer Verkettungen mit linearen Funktionen bestimmen",
+     "beispiel": ""
+    },
+    {
+     "text": "Einfache additive und multiplikative Verknüpfungen mit ganzrationalen Funktionen ableiten",
+     "beispiel": ""
+    },
+    {
+     "text": "Funktionsscharen mit e-Funktionen zur Problemlösung nutzen",
+     "eA": true,
+     "beispiel": ""
+    },
+    {
+     "text": "e-Funktionen und einfache ln-Funktionen sowie deren Verkettungen und Verknüpfungen untersuchen",
+     "eA": true,
+     "beispiel": ""
+    },
+    {
+     "text": "Nullstellen, Extrem- und Wendepunkte von Funktionsscharen parameterabhängig bestimmen",
+     "eA": true,
+     "beispiel": ""
+    },
+    {
+     "text": "Einfache Fallunterscheidungen bei Funktionsscharen durchführen",
+     "eA": true,
+     "beispiel": ""
+    },
+    {
+     "text": "Bestimmte Integrale von e-Funktionen mit linearen Exponenten als Bestandsänderungen berechnen",
+     "beispiel": ""
+    },
+    {
+     "text": "Die ln-Funktion als Stammfunktion einfacher gebrochen-rationaler Funktionen nutzen",
+     "eA": true,
+     "beispiel": ""
     }
    ]
   },
   {
    "id": "bed",
-   "name": "Bedingte Wahrscheinlichkeit",
+   "name": "Wahrscheinlichkeit und bedingte Wahrscheinlichkeit",
    "stufe": 4,
+   "jahr": 1,
    "bereich": "S",
+   "modul": "2",
+   "modulname": "Der Zufall steht Modell",
    "baut_auf": [
     "sdat"
    ],
    "nur_eA": false,
    "kompetenzen": [
     {
-     "text": "Vierfeldertafel",
+     "text": "Relative Häufigkeit und Wahrscheinlichkeit unterscheiden",
      "beispiel": ""
     },
     {
-     "text": "Bedingte Wahrscheinlichkeit",
+     "text": "Gesetz der großen Zahlen kennen und nutzen",
      "beispiel": ""
     },
     {
-     "text": "Stochastische Unabhängigkeit",
+     "text": "Zufallsexperimente durch Ergebnis- und Ereignismengen beschreiben",
      "beispiel": ""
     },
     {
-     "text": "Umkehrung eines Baumdiagramms (Bayes)",
+     "text": "Zufallsexperimente mithilfe von Baumdiagrammen beschreiben",
+     "beispiel": ""
+    },
+    {
+     "text": "Empirische, subjektive und theoretische (Laplace-)Wahrscheinlichkeitskonzepte nutzen",
+     "beispiel": ""
+    },
+    {
+     "text": "Baumdiagramme und Vierfeldertafeln zur Bestimmung bedingter Wahrscheinlichkeiten nutzen",
+     "beispiel": ""
+    },
+    {
+     "text": "Den Satz von Bayes anwenden",
+     "beispiel": ""
+    },
+    {
+     "text": "Ereignisse auf stochastische Unabhängigkeit untersuchen",
+     "beispiel": ""
+    },
+    {
+     "text": "Simulationen zur Untersuchung stochastischer Situationen verwenden",
      "beispiel": ""
     }
    ]
   },
   {
    "id": "zv",
-   "name": "Zufallsgrößen",
+   "name": "Verteilungen und Kenngrößen",
    "stufe": 5,
+   "jahr": 1,
    "bereich": "S",
+   "modul": "2",
+   "modulname": "Der Zufall steht Modell",
    "baut_auf": [
     "bed"
    ],
    "nur_eA": false,
    "kompetenzen": [
     {
-     "text": "Wahrscheinlichkeitsverteilung",
+     "text": "Arithmetisches Mittel und Erwartungswert unterscheiden",
      "beispiel": ""
     },
     {
-     "text": "Erwartungswert",
+     "text": "Häufigkeits- und Wahrscheinlichkeitsverteilungen in unterschiedlichen Darstellungen, z. B. Histogrammen, darstellen",
      "beispiel": ""
     },
     {
-     "text": "Varianz und Standardabweichung",
+     "text": "Darstellungen von Verteilungen interpretieren und ihre Angemessenheit beurteilen",
+     "beispiel": ""
+    },
+    {
+     "text": "Lage- und Streumaße empirischer Daten und Wahrscheinlichkeitsverteilungen bestimmen und deuten",
+     "beispiel": ""
+    },
+    {
+     "text": "Varianz und Standardabweichung bestimmen und interpretieren",
+     "beispiel": ""
+    },
+    {
+     "text": "Daten aus Texten und Darstellungen entnehmen und ihre Plausibilität stochastisch prüfen",
+     "beispiel": ""
+    },
+    {
+     "text": "Wahrscheinlichkeitsbasierte Aussagen beurteilen und geeignete Schlüsse ziehen",
+     "beispiel": ""
+    },
+    {
+     "text": "Stochastische Modelle erstellen, interpretieren und beurteilen",
      "beispiel": ""
     }
    ]
@@ -576,7 +865,10 @@
    "id": "bin",
    "name": "Binomialverteilung",
    "stufe": 6,
+   "jahr": 2,
    "bereich": "S",
+   "modul": "5",
+   "modulname": "Anwendungsprobleme der Stochastik",
    "baut_auf": [
     "zv",
     "rech"
@@ -584,27 +876,39 @@
    "nur_eA": false,
    "kompetenzen": [
     {
-     "text": "Bernoulli-Kette",
+     "text": "Zufallsexperimente mit diskreten Zufallsgrößen und Wahrscheinlichkeitsverteilungen beschreiben",
      "beispiel": ""
     },
     {
-     "text": "Formel von Bernoulli",
+     "text": "Charakteristische Eigenschaften von Wahrscheinlichkeitsverteilungen nutzen",
      "beispiel": ""
     },
     {
-     "text": "Kumulierte Wahrscheinlichkeit",
+     "text": "Die Formel für die Wahrscheinlichkeitsverteilung einer binomialverteilten Zufallsgröße begründen",
      "beispiel": ""
     },
     {
-     "text": "Erwartungswert und σ",
+     "text": "Die Binomialverteilung zur stochastischen Modellierung nutzen",
      "beispiel": ""
     },
     {
-     "text": "„Mindestens-ein-Treffer“-Aufgaben",
+     "text": "Einzelwahrscheinlichkeiten und kumulierte Wahrscheinlichkeiten mithilfe digitaler Werkzeuge oder Tabellen bestimmen",
      "beispiel": ""
     },
     {
-     "text": "Histogramm deuten",
+     "text": "Erwartungswert und Standardabweichung einer binomialverteilten Zufallsgröße berechnen und nutzen",
+     "beispiel": ""
+    },
+    {
+     "text": "Sigma-Regeln für Wahrscheinlichkeitsaussagen bei binomialverteilten Zufallsgrößen nutzen",
+     "beispiel": ""
+    },
+    {
+     "text": "Stochastische Modelle erstellen, interpretieren und beurteilen",
+     "beispiel": ""
+    },
+    {
+     "text": "Die Übertragbarkeit von Stichprobeneigenschaften auf die Grundgesamtheit problematisieren",
      "beispiel": ""
     }
    ]
@@ -613,30 +917,27 @@
    "id": "test",
    "name": "Hypothesentests",
    "stufe": 7,
+   "jahr": 2,
    "bereich": "S",
+   "modul": "5",
+   "modulname": "Anwendungsprobleme der Stochastik",
    "baut_auf": [
     "bin"
    ],
-   "nur_eA": false,
+   "nur_eA": true,
    "kompetenzen": [
     {
-     "text": "Nullhypothese und Gegenhypothese",
+     "text": "Ein- und zweiseitige Hypothesentests durchführen",
+     "eA": true,
      "beispiel": ""
     },
     {
-     "text": "Annahme- und Ablehnungsbereich",
+     "text": "Null- und Alternativhypothesen formulieren und Tests konzipieren",
+     "eA": true,
      "beispiel": ""
     },
     {
-     "text": "Fehler 1. und 2. Art",
-     "beispiel": ""
-    },
-    {
-     "text": "Signifikanzniveau",
-     "beispiel": ""
-    },
-    {
-     "text": "Zweiseitiger Test",
+     "text": "Fehler erster und zweiter Art untersuchen und die Unsicherheit von Tests beurteilen",
      "eA": true,
      "beispiel": ""
     }
@@ -646,53 +947,34 @@
    "id": "norm",
    "name": "Normalverteilung",
    "stufe": 7,
+   "jahr": 2,
    "bereich": "S",
+   "modul": "5",
+   "modulname": "Anwendungsprobleme der Stochastik",
    "baut_auf": [
     "zv",
     "int"
    ],
-   "nur_eA": false,
-   "kompetenzen": [
-    {
-     "text": "Dichtefunktion, Glockenkurve",
-     "beispiel": ""
-    },
-    {
-     "text": "Parameter μ und σ",
-     "beispiel": ""
-    },
-    {
-     "text": "Wahrscheinlichkeiten berechnen",
-     "beispiel": ""
-    },
-    {
-     "text": "Näherung der Binomialverteilung",
-     "eA": true,
-     "beispiel": ""
-    }
-   ]
-  },
-  {
-   "id": "konf",
-   "name": "Prognose- und Konfidenzintervalle",
-   "stufe": 8,
-   "bereich": "S",
-   "baut_auf": [
-    "bin",
-    "norm"
-   ],
    "nur_eA": true,
    "kompetenzen": [
     {
-     "text": "Prognoseintervall für relative Häufigkeiten",
+     "text": "Normalverteilte Zufallsgrößen zur Modellierung und für Wahrscheinlichkeitsaussagen nutzen",
+     "eA": true,
      "beispiel": ""
     },
     {
-     "text": "Konfidenzintervall deuten",
+     "text": "Wahrscheinlichkeiten der Normalverteilung mithilfe digitaler Werkzeuge oder Tabellen bestimmen",
+     "eA": true,
      "beispiel": ""
     },
     {
-     "text": "Stichprobenumfang bestimmen",
+     "text": "Diskrete und stetige Zufallsgrößen am Beispiel von Binomial- und Normalverteilung unterscheiden",
+     "eA": true,
+     "beispiel": ""
+    },
+    {
+     "text": "Eine Binomialverteilung mithilfe einer Normalverteilung approximieren",
+     "eA": true,
      "beispiel": ""
     }
    ]
@@ -701,35 +983,49 @@
    "id": "vek",
    "name": "Vektoren im Raum",
    "stufe": 3,
+   "jahr": 1,
    "bereich": "L",
+   "modul": "3",
+   "modulname": "Koordinatengeometrie",
    "baut_auf": [
-    "geo",
-    "term"
+    "geo"
    ],
    "nur_eA": false,
    "kompetenzen": [
     {
-     "text": "3D-Koordinatensystem",
+     "text": "Vektoren im zwei- und dreidimensionalen Koordinatensystem als Zahlentupel beschreiben",
      "beispiel": ""
     },
     {
-     "text": "Ortsvektor, Verbindungsvektor",
+     "text": "Vektoren als Ortsvektoren, Verbindungsvektoren und Verschiebungsvektoren deuten",
      "beispiel": ""
     },
     {
-     "text": "Addition, Skalarmultiplikation",
+     "text": "Räumliche Objekte mathematisch modellieren und koordinatisieren",
      "beispiel": ""
     },
     {
-     "text": "Betrag, Einheitsvektor",
+     "text": "Mathematische Objekte im zwei- und dreidimensionalen Koordinatensystem zeichnen",
      "beispiel": ""
     },
     {
-     "text": "Linearkombination",
+     "text": "Beträge von Vektoren und Streckenlängen berechnen",
      "beispiel": ""
     },
     {
-     "text": "Lineare Abhängigkeit, Kollinearität",
+     "text": "Vektoren addieren und subtrahieren",
+     "beispiel": ""
+    },
+    {
+     "text": "Vektoren mit einem Skalar multiplizieren",
+     "beispiel": ""
+    },
+    {
+     "text": "Vektoroperationen geometrisch veranschaulichen",
+     "beispiel": ""
+    },
+    {
+     "text": "Vektoren auf Kollinearität untersuchen",
      "beispiel": ""
     }
    ]
@@ -738,30 +1034,29 @@
    "id": "lgs",
    "name": "Lineare Gleichungssysteme",
    "stufe": 3,
+   "jahr": 2,
    "bereich": "L",
+   "modul": "6/7",
+   "modulname": "Gemeinsame Grundlage der Wahlpflichtmodule 6 und 7",
    "baut_auf": [
     "term"
    ],
    "nur_eA": false,
    "kompetenzen": [
     {
-     "text": "Einsetz- und Additionsverfahren",
+     "text": "Lineare Gleichungssysteme in Anwendungskontexten aufstellen",
      "beispiel": ""
     },
     {
-     "text": "Gauß-Algorithmus",
+     "text": "Geeignete Verfahren zur Lösung linearer Gleichungssysteme auswählen und anwenden",
      "beispiel": ""
     },
     {
-     "text": "Lösungsmenge: keine, eine, unendlich viele",
+     "text": "Das Gaußsche Eliminationsverfahren erläutern und anwenden",
      "beispiel": ""
     },
     {
-     "text": "Parameterlösungen",
-     "beispiel": ""
-    },
-    {
-     "text": "Rechnereinsatz",
+     "text": "Endformen des Gauß-Verfahrens im Hinblick auf die Anzahl der Lösungstupel deuten",
      "beispiel": ""
     }
    ]
@@ -770,7 +1065,11 @@
    "id": "ger",
    "name": "Geraden",
    "stufe": 4,
+   "jahr": 2,
    "bereich": "L",
+   "modul": "6",
+   "modulname": "Analytische Geometrie (Wahlpflicht)",
+   "wahl": "6",
    "baut_auf": [
     "vek",
     "lgs"
@@ -778,19 +1077,19 @@
    "nur_eA": false,
    "kompetenzen": [
     {
-     "text": "Parametergleichung",
+     "text": "Geraden und Ebenen mithilfe von Vektoren analytisch beschreiben",
      "beispiel": ""
     },
     {
-     "text": "Punktprobe",
+     "text": "Prüfen, ob ein Punkt auf einer Geraden oder in einer Ebene liegt",
      "beispiel": ""
     },
     {
-     "text": "Lage zweier Geraden (identisch, parallel, schneidend, windschief)",
+     "text": "Schnittpunkte zweier Geraden berechnen",
      "beispiel": ""
     },
     {
-     "text": "Schnittpunkt berechnen",
+     "text": "Lagebeziehungen zweier Geraden im Raum untersuchen",
      "beispiel": ""
     }
    ]
@@ -799,26 +1098,26 @@
    "id": "mat",
    "name": "Matrizen",
    "stufe": 4,
+   "jahr": 2,
    "bereich": "L",
+   "modul": "7",
+   "modulname": "Lineare Algebra (Wahlpflicht)",
+   "wahl": "7",
    "baut_auf": [
     "lgs"
    ],
    "nur_eA": false,
    "kompetenzen": [
     {
-     "text": "Matrix als Datenspeicher",
+     "text": "Nachfolgende Zustandsvektoren mithilfe von Matrixmultiplikation bestimmen",
      "beispiel": ""
     },
     {
-     "text": "Addition, Skalar- und Matrizenmultiplikation",
+     "text": "Eindeutig bestimmbare vorausgehende Zustandsvektoren mithilfe inverser Matrizen bestimmen",
      "beispiel": ""
     },
     {
-     "text": "Inverse Matrix",
-     "beispiel": ""
-    },
-    {
-     "text": "Verflechtungen (Materialbedarf)",
+     "text": "Matrixpotenzen berechnen und nutzen",
      "beispiel": ""
     }
    ]
@@ -827,26 +1126,25 @@
    "id": "skal",
    "name": "Skalarprodukt und Orthogonalität",
    "stufe": 5,
+   "jahr": 1,
    "bereich": "L",
+   "modul": "3",
+   "modulname": "Koordinatengeometrie",
    "baut_auf": [
     "vek"
    ],
    "nur_eA": false,
    "kompetenzen": [
     {
-     "text": "Skalarprodukt berechnen",
+     "text": "Skalarprodukte berechnen und geometrisch deuten",
      "beispiel": ""
     },
     {
-     "text": "Orthogonalität prüfen",
+     "text": "Winkel zwischen Vektoren mithilfe des Skalarprodukts bestimmen",
      "beispiel": ""
     },
     {
-     "text": "Winkel zwischen Vektoren",
-     "beispiel": ""
-    },
-    {
-     "text": "Abstand zweier Punkte",
+     "text": "Vierecke mithilfe von Orthogonalität, Beträgen und Kollinearität untersuchen",
      "beispiel": ""
     }
    ]
@@ -855,7 +1153,11 @@
    "id": "eb",
    "name": "Ebenen",
    "stufe": 6,
+   "jahr": 2,
    "bereich": "L",
+   "modul": "6",
+   "modulname": "Analytische Geometrie (Wahlpflicht)",
+   "wahl": "6",
    "baut_auf": [
     "ger",
     "skal"
@@ -863,23 +1165,15 @@
    "nur_eA": false,
    "kompetenzen": [
     {
-     "text": "Parameterform",
+     "text": "Ebenengleichungen zwischen Parameterform, Normalenform und Koordinatenform umformen",
      "beispiel": ""
     },
     {
-     "text": "Normalenform und Koordinatenform",
+     "text": "Spurpunkte von Geraden und Ebenen bestimmen und nutzen",
      "beispiel": ""
     },
     {
-     "text": "Kreuzprodukt",
-     "beispiel": ""
-    },
-    {
-     "text": "Umwandlung der Formen",
-     "beispiel": ""
-    },
-    {
-     "text": "Spurpunkte, Punktprobe",
+     "text": "Normalenvektoren bestimmen und nutzen",
      "beispiel": ""
     }
    ]
@@ -888,51 +1182,44 @@
    "id": "proz",
    "name": "Übergangsprozesse",
    "stufe": 6,
+   "jahr": 2,
    "bereich": "L",
+   "modul": "7",
+   "modulname": "Lineare Algebra (Wahlpflicht)",
+   "wahl": "7",
    "baut_auf": [
     "mat"
    ],
    "nur_eA": false,
    "kompetenzen": [
     {
-     "text": "Übergangsmatrix und Zustandsvektor",
+     "text": "Wachstums-, Umverteilungs- und Produktionsverflechtungsprozesse mithilfe von Übergangsgraphen, Übergangsmatrizen und Zustandsvektoren modellieren",
      "beispiel": ""
     },
     {
-     "text": "Entwicklung über mehrere Schritte",
+     "text": "Modelle anhand von Übergangsgraphen und Matrixelementen vergleichen und validieren",
      "beispiel": ""
     },
     {
-     "text": "Stationäre Verteilung",
+     "text": "Modelle durch zusätzliche Einflussgrößen modifizieren",
      "beispiel": ""
     },
     {
-     "text": "Fixvektor als Gleichgewicht",
-     "beispiel": ""
-    }
-   ]
-  },
-  {
-   "id": "abb",
-   "name": "Abbildungen mit Matrizen",
-   "stufe": 6,
-   "bereich": "L",
-   "baut_auf": [
-    "mat",
-    "vek"
-   ],
-   "nur_eA": true,
-   "kompetenzen": [
-    {
-     "text": "Verschiebung, Streckung, Drehung",
+     "text": "Fixvektoren interpretieren",
      "beispiel": ""
     },
     {
-     "text": "Abbildungsmatrix aufstellen",
+     "text": "Das Langzeitverhalten von Prozessen mithilfe digitaler Werkzeuge experimentell untersuchen",
      "beispiel": ""
     },
     {
-     "text": "Fixpunkte",
+     "text": "Uneindeutige vorausgehende Zustände im erhöhten Anforderungsniveau bestimmen",
+     "eA": true,
+     "beispiel": ""
+    },
+    {
+     "text": "Fixvektoren, Grenzmatrizen und Grenzvektoren im erhöhten Anforderungsniveau bestimmen und interpretieren",
+     "eA": true,
      "beispiel": ""
     }
    ]
@@ -941,87 +1228,102 @@
    "id": "lage",
    "name": "Lagebeziehungen und Schnitte",
    "stufe": 7,
+   "jahr": 2,
    "bereich": "L",
+   "modul": "6",
+   "modulname": "Analytische Geometrie (Wahlpflicht)",
+   "wahl": "6",
    "baut_auf": [
     "eb"
    ],
    "nur_eA": false,
    "kompetenzen": [
     {
-     "text": "Gerade und Ebene",
+     "text": "Schnittpunkte von Geraden und Ebenen berechnen",
      "beispiel": ""
     },
     {
-     "text": "Ebene und Ebene",
+     "text": "Lagebeziehungen zwischen Gerade und Ebene untersuchen",
      "beispiel": ""
     },
     {
-     "text": "Schnittgerade",
+     "text": "Winkel zwischen Geraden, zwischen Gerade und Ebene sowie zwischen Ebenen berechnen",
      "beispiel": ""
     },
     {
-     "text": "Schnittwinkel",
+     "text": "Lagebeziehungen zwischen zwei Ebenen untersuchen",
+     "eA": true,
      "beispiel": ""
     }
    ]
   },
   {
    "id": "abst",
-   "name": "Abstände und Winkel",
+   "name": "Abstände und Spiegelungen",
    "stufe": 8,
+   "jahr": 2,
    "bereich": "L",
+   "modul": "6",
+   "modulname": "Analytische Geometrie (Wahlpflicht)",
+   "wahl": "6",
    "baut_auf": [
     "lage"
    ],
    "nur_eA": false,
    "kompetenzen": [
     {
-     "text": "Abstand Punkt–Ebene",
+     "text": "Einen Punkt an einer Ebene spiegeln",
      "beispiel": ""
     },
     {
-     "text": "Abstand Punkt–Gerade",
-     "beispiel": ""
-    },
-    {
-     "text": "Winkel Gerade–Ebene",
-     "beispiel": ""
-    },
-    {
-     "text": "Abstand windschiefer Geraden",
+     "text": "Abstände zwischen Punkten, Geraden und Ebenen bestimmen",
      "eA": true,
      "beispiel": ""
     },
     {
-     "text": "Spiegelung an Ebene",
+     "text": "Geometrische Objekte an Ebenen spiegeln",
      "eA": true,
-     "beispiel": ""
-    }
-   ]
-  },
-  {
-   "id": "koerp",
-   "name": "Körper und Anwendungen",
-   "stufe": 8,
-   "bereich": "L",
-   "baut_auf": [
-    "eb"
-   ],
-   "nur_eA": false,
-   "kompetenzen": [
-    {
-     "text": "Dreiecks- und Parallelogrammfläche",
-     "beispiel": ""
-    },
-    {
-     "text": "Volumen von Pyramide und Prisma",
-     "beispiel": ""
-    },
-    {
-     "text": "Modellieren (Dächer, Schatten, Flugbahnen)",
      "beispiel": ""
     }
    ]
   }
+ ],
+ "prozessbezogene_kompetenzen": [
+  {
+   "id": "K1",
+   "name": "Mathematisch argumentieren"
+  },
+  {
+   "id": "K2",
+   "name": "Mathematisch kommunizieren"
+  },
+  {
+   "id": "K3",
+   "name": "Probleme mathematisch lösen"
+  },
+  {
+   "id": "K4",
+   "name": "Mathematisch modellieren"
+  },
+  {
+   "id": "K5",
+   "name": "Mathematisch darstellen"
+  },
+  {
+   "id": "K6",
+   "name": "Mit mathematischen Objekten umgehen"
+  },
+  {
+   "id": "K7",
+   "name": "Mit Medien mathematisch arbeiten"
+  }
+ ],
+ "hinweise_zur_nutzung": [
+  "Die sieben Module des Bildungsplans bilden die fachliche Hauptstruktur.",
+  "Grundlagen aus der Sekundarstufe I sind separat gekennzeichnet und nicht als zusätzliche Studienstufenmodule zu verstehen.",
+  "eA kennzeichnet Inhalte, die im Bildungsplan ausdrücklich dem erhöhten Anforderungsniveau zugeordnet sind.",
+  "Die allgemeinen prozessbezogenen Kompetenzen K1 bis K7 gelten modulübergreifend und werden in dieser Version noch nicht einzelnen Kompetenzknoten zugewiesen.",
+  "stufe = Aufbauhöhe im 3D-Netz (nur Darstellung), jahr = 0 Grundlagen, 1 Studienstufe 1, 2 Studienstufe 2.",
+  "wahl = \"6\" oder \"7\": Thema gehört nur zu diesem Wahlpflichtmodul. Ohne Eintrag gilt es für alle."
  ]
 }
