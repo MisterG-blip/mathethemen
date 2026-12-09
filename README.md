@@ -7,7 +7,8 @@ Dateien: `index.html` (Seite mit Footer), `style.css` (Aussehen), `script.js` (F
 {
  "id": "kurve",              // eindeutige Kennung, nur Kleinbuchstaben
  "name": "Kurvendiskussion",
- "stufe": 7,                 // Höhe im Netz, 0 = ganz unten (nur Darstellung)
+ "kurz": "Kurven",            // optional: kürzere Beschriftung im Netz
+ "stufe": 7,                 // Höhe im Netz, 0 = ganz unten, beliebig hoch (z. B. bis 15)
  "jahr": 1,                  // 0 Grundlagen, 1 Studienstufe 1, 2 Studienstufe 2
  "modul": "1.1",             // optional, Modul des Bildungsplans
  "modulname": "…",           // optional

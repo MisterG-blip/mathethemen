@@ -3,22 +3,23 @@
 <head>
 <meta charset="utf-8">
 <title>Skillbaum Mathe-Abitur Hamburg</title>
-<meta name="Skillbaum" content="Interaktiver 3D-Skillbaum Mathematik der Hamburger Abiturienten (Hamburg, gA und eA). Der Skillbaum zeigt dir, was du schon draufhast, welche Fähigkeiten noch fehlen und welche Herausforderungen als Nächstes auf dich warten. Drehbares Netz, aufklappbare Kompetenzlisten und eine Abhak-Checkliste für den Lernstand.">
+<meta name="description" content="Interaktiver 3D-Skillbaum Mathematik der Hamburger Abiturienten (Hamburg, gA und eA). Der Skillbaum zeigt dir, was du schon draufhast, welche Fähigkeiten noch fehlen und welche Herausforderungen als Nächstes auf dich warten. Drehbares Netz, aufklappbare Kompetenzlisten und eine Abhak-Checkliste für den Lernstand.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="eyebrow">Missionscontrol Mathematics · Hamburg</div><h1>Skillbaum: Mathe-Abitur</h1><p>Der Skillbaum zeigt dir, was du schon draufhast, welche Fähigkeiten noch fehlen und welche Herausforderungen als Nächstes auf dich warten.</p></header>
-<div class="bar"><button id="ga" aria-pressed="false">gA-Modus aktivieren</button><button id="reset">Zurück zum Start</button><button id="todo-btn" aria-pressed="false">Nächste Mission</button><button id="prn">Skillbaum exportieren</button><span class="seg" aria-label="Wahlpflichtmodul"><button class="wb on" data-w="">Alle Pfade</button><button class="wb" data-w="6">Geometrie-Pfad</button><button class="wb" data-w="7">Algebra-Pfad</button></span><span class="seg"><button class="jb on" data-j="">Gesamter Baum</button><button class="jb" data-j="0">Wurzel des Baums</button><button class="jb" data-j="1">Level 1</button><button class="jb" data-j="2">Level 2</button></span></div>
+<header><div class="eyebrow">Mission Control · Mathematik Hamburg</div><h1>Skillbaum Mathe-Abitur</h1><p>Der Skillbaum zeigt dir, was du schon draufhast, welche Fähigkeiten noch fehlen und welche Herausforderungen als Nächstes auf dich warten.</p></header>
+<div class="bar"><button id="ga" aria-pressed="false">Niveau: eA</button><button id="reset">Ansicht zurücksetzen</button><button id="todo-btn" aria-pressed="false">Nächste Mission</button><button id="prn">Druckansicht</button><span class="seg" aria-label="Wahlpflichtmodul"><button class="wb on" data-w="">Beide Wahlmodule</button><button class="wb" data-w="6">Geometrie-Modul</button><button class="wb" data-w="7">Algebra-Modul</button></span><span class="seg"><button class="jb on" data-j="">Alle Stufen</button><button class="jb" data-j="0">Grundlagen</button><button class="jb" data-j="1">Studienstufe 1</button><button class="jb" data-j="2">Studienstufe 2</button></span></div>
 <main>
-<div class="pod"><div class="cap"><span class="led"></span><span>Inkubator MATH-01</span><span class="led o"></span></div>
+<div class="pod"><div class="cap"><span class="led"></span><span>Monitor MATH-01</span><span id="tm"></span></div>
 <div id="stage"><canvas id="cv" aria-label="Drehbares 3D-Netz der Abiturthemen"></canvas>
-<div class="leg"><span><i style="background:var(--cB)"></i>Basis</span><span><i style="background:var(--cA)"></i>Analysis</span><span><i style="background:var(--cS)"></i>Stochastik</span><span><i style="background:var(--cL)"></i>Lineare Algebra / Geometrie</span><span><i style="border:2px solid var(--accent);background:transparent"></i>pulsiert: nächster Schritt</span><span><i style="background:var(--lv1)"></i>! erst festigen</span></div>
+<details class="leg" open><summary>Legende</summary><div><span><i style="background:var(--cB)"></i>Basis</span><span><i style="background:var(--cA)"></i>Analysis</span><span><i style="background:var(--cS)"></i>Stochastik</span><span><i style="background:var(--cL)"></i>Lineare Algebra / Geometrie</span><span><i style="border:2px solid var(--accent);background:transparent"></i>pulsiert: nächster Schritt</span><span><i style="background:var(--lv1)"></i>! erst festigen</span></div></details><div id="boot" aria-hidden="true"><pre></pre></div>
 <div class="hint">Ziehen = drehen, Scrollen oder Zwicken = zoomen, Klick = Thema. Gestrichelt = nur eA. Die Füllung zeigt deine Einschätzung (rot unsicher, gelb geht so, grün sicher).</div></div>
-<div class="cap low"><span>Probe: Abitur Hamburg</span><span id="pct">Lernstand 0 %</span></div></div>
-<aside><div class="tabs"><button class="tab on" data-t="d">Thema</button><button class="tab" data-t="t">Alle Themen</button><button class="tab" data-t="n">Als Nächstes</button></div>
-<div class="prog" id="prog"></div><div id="todo"></div><div id="detail"></div><div id="tree" hidden></div><div id="next" hidden></div></aside>
+<div class="cap low"><span id="tel"></span><span id="pct">Sicher: 0 %</span></div></div>
+<aside class="fr"><div class="scr"><div class="tabs"><button class="tab on" data-t="d">Thema</button><button class="tab" data-t="t">Alle Themen</button><button class="tab" data-t="n">Als Nächstes</button></div>
+<div class="prog" id="prog"></div><div id="todo"></div><div id="detail"></div><div id="tree" hidden></div><div id="next" hidden></div></div></aside>
 </main>
+<div id="pdlg" hidden role="dialog" aria-modal="true" aria-labelledby="pdh"><div class="box fr"><h2 id="pdh">Druckansicht</h2><p class="note">Wähle die Themen für den Ausdruck. Die aktiven Filter (Niveau, Wahlmodul) gelten mit.</p><div id="plist"></div><label class="opt"><input type="checkbox" id="popen"> Nur Kompetenzen, die noch nicht sicher sind</label><div class="row"><button id="pgo" class="on">Drucken</button><button id="pno">Abbrechen</button></div></div></div>
 <div id="print"></div>
 <nav class="footer-nav">
     <div class="nav-links">
@@ -26,7 +27,7 @@
         <a href="https://ichwillzocken.com/dev" class="nav-link">Developer</a>
         <a href="https://ichwillzocken.com/docs/Impressum" class="nav-link">Impressum / Datenschutz</a>
     </div>
-    <footer>© 2026 MISTER G</footer>
+    <footer><span class="led"></span> Lernstand nur lokal in diesem Browser · © 2026 MISTER G · <span id="wipe"><button id="wipe-btn">Alle Daten löschen</button></span></footer>
 </nav>
 <script src="script.js"></script>
 </body>

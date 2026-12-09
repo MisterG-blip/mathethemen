@@ -112,7 +112,7 @@
     },
     {
      "text": "Mittelsenkrechte und Winkelhalbierende",
-     "beispiel": ""
+     "beispiel": "Wie konstruiert man einen Umkreis eines Dreiecks? "
     },
     {
      "text": "Flächen und Volumina",
@@ -124,11 +124,11 @@
     },
     {
      "text": "Punkte in zweidimensionalen Koordinatensystemen eintragen und ablesen",
-     "beispiel": " Was ist der Unterschied zwischen (5|7) und (7|5)?"
+     "beispiel": "Was ist der Unterschied zwischen (5|7) und (7|5)?"
     },
     {
      "text": "Abstände im Koordinatensystem bestimmen",
-     "beispiel": ""
+     "beispiel": "Wie groß ist der Abstand zwischen (5|7) und (8|11)?"
     },
     {
      "text": "Einfache geometrische Objekte koordinatisieren",
@@ -254,7 +254,7 @@
    "kompetenzen": [
     {
      "text": "Ganzrationale Funktionen darstellen und in Sachzusammenhängen anwenden",
-     "beispiel": "Wie werden Polynome verwendet Querschnitte darzustellen?"
+     "beispiel": "Wie werden Polynome verwendet um Querschnitte darzustellen?"
     },
     {
      "text": "Einfache gebrochen-rationale Funktionen darstellen und anwenden",
@@ -302,7 +302,7 @@
    "kompetenzen": [
     {
      "text": "Koeffizienten ganzrationaler Funktionen mithilfe linearer Gleichungssysteme bestimmen (Steckbriefaufgaben)",
-     "beispiel": "Was ist das Gauß-Verfahren?"
+     "beispiel": "Was ist das Gauß-Verfahren / Additionsverfahren?"
     },
     {
      "text": "Quadratische Gleichungen mit geeigneten Verfahren lösen",
@@ -314,7 +314,7 @@
     },
         {
      "text": "Gleichungen graphisch lösen",
-     "beispiel": "Was bestimmt man den Schnittpunkt im Koordinatensystem?"
+     "beispiel": "Wie bestimmt man den Schnittpunkt im Koordinatensystem?"
     },
     {
      "text": "Biquadratische Gleichungen durch Substitution lösen",
@@ -350,7 +350,7 @@
     },
     {
      "text": "Abschnittsweise definierte Funktionen auf Sprung- und Knickfreiheit untersuchen",
-     "beispiel": "Was ist ein Sprung?"
+     "beispiel": "Was ist ein Sprung?\nWas ist ein Intervall? "
     }
    ]
   },
@@ -369,43 +369,43 @@
    "kompetenzen": [
     {
      "text": "Mittlere Änderungsrate in Sachzusammenhängen interpretieren",
-     "beispiel": ""
+     "beispiel": "Wie ist die Durchschnittsgeschwindigkeit?"
     },
     {
      "text": "Mittlere Änderungsrate als Sekantensteigung deuten",
-     "beispiel": ""
+     "beispiel": "Was ist eine Sekante bei Funktionen? Was ist eine Sekante bei Kreisen?"
     },
     {
      "text": "Annäherung der mittleren an die lokale Änderungsrate beschreiben",
-     "beispiel": ""
+     "beispiel": "Was ist ein Grenzwert?"
     },
     {
      "text": "Lokale Änderungsrate in Sachzusammenhängen interpretieren",
-     "beispiel": ""
+     "beispiel": "Was ist die momentane Geschwindigkeit, wenn es bergaus/bergab geht?"
     },
     {
      "text": "Lokale Änderungsrate als Tangentensteigung deuten",
-     "beispiel": ""
+     "beispiel": "Was ist der Unterschied einer Tangenten und einer Sekanten einer Funktion?"
     },
     {
      "text": "Tangentensteigung an Beispielen mithilfe des Grenzwerts des Differenzenquotienten berechnen",
-     "beispiel": ""
+     "beispiel": "Wie hängen Differenzenquotient und Differentialquotient zusammen?"
     },
     {
      "text": "Ableitungsfunktion als Funktion der lokalen Änderungsraten beschreiben",
-     "beispiel": ""
+     "beispiel": "Welche Bedeutung hat die 1. Ableitung?"
     },
     {
      "text": "Tangentialgleichung aufstellen",
-     "beispiel": ""
+     "beispiel": "Wie kann eine lienare Funktion aufgestellt werden?"
     },
     {
      "text": "Steigungswinkel mithilfe des Tangens berechnen",
-     "beispiel": ""
+     "beispiel": "Wo ist das rechtwinklige Dreieck und was hat das mit der Steigung zu tun?"
     },
     {
      "text": "Graphen der Ableitungsfunktion aus dem Graphen einer Funktion herleiten",
-     "beispiel": ""
+     "beispiel": "Beende den Satz: Bei einem Maximum muss die 1. Ableitung  ...  "
     }
    ]
   },
@@ -424,15 +424,15 @@
    "kompetenzen": [
     {
      "text": "Ableitungsregeln: Potenz-, Faktor- und Summenregel anwenden",
-     "beispiel": ""
+     "beispiel": "Bestimme die Ableitung von: f(x) = 3x³-2x²-4."
     },
     {
      "text": "Höhere Ableitungen bestimmen",
-     "beispiel": ""
+     "beispiel": "Bestimme die 3. Ableitung von f(x) = 3x³-2x²-4."
     },
     {
      "text": "Produktregel und Kettenregel anwenden",
-     "beispiel": "f(x) = (3x + 1)². Äußere Funktion u² (Ableitung 2u), innere Funktion 3x + 1 (Ableitung 3). Also f′(x) = 2(3x + 1)·3 = 6(3x + 1)."
+     "beispiel": "f(x) = (3x + 1)² und und g(x) = 2x * sin (3x)."
     }
    ]
   },
@@ -451,33 +451,33 @@
    "kompetenzen": [
     {
      "text": "Monotonie mithilfe der Ableitungsfunktion untersuchen",
-     "beispiel": ""
+     "beispiel": "Was genau gibt die 1. Ableitung an?"
     },
     {
      "text": "Lokale Extremstellen mithilfe der ersten und zweiten Ableitung bestimmen und klassifizieren",
-     "beispiel": ""
+     "beispiel": "Warum soll die 1. Ableitung 'Null' sein?"
     },
     {
      "text": "Das Vorzeichenwechselkriterium zur Untersuchung lokaler Extrema nutzen",
-     "beispiel": ""
+     "beispiel": "Bei welchem Extremum geht es erst bergaus und dann bergab?"
     },
     {
      "text": "Wendepunkte mithilfe der zweiten und dritten Ableitung bestimmen",
-     "beispiel": ""
+     "beispiel": "Woran erkennst man, dass ein Graph seine Krümmungsrichtung ändert?\nWelche Rolle spielen dabei die zweite und dritte Ableitung?"
     },
     {
      "text": "Krümmungsverhalten von Funktionen untersuchen",
-     "beispiel": ""
+     "beispiel": "Wenn die 1. Ableitung für die Steigung beschreibt: Was sagt dann die zweite Ableitung über den Graphen aus?"
     },
     {
      "text": "Lokale und globale Extrema unterscheiden",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Ein Berg kann höher sein als seine unmittelbare Umgebung, ohne der höchste Berg der ganzen Landschaft zu sein."
     },
     {
      "text": "Ableitung mithilfe der Approximation durch lineare Funktionen deuten",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Wie lässt sich eine Funktion in der Nähe einer bestimmten Stelle durch eine Gerade annähern? Welche Rolle spielt die Ableitung für diese Näherung?"
     }
    ]
   },
@@ -530,7 +530,7 @@
   },
   {
    "id": "opt",
-   "name": "Optimierung und Funktionenscharen",
+   "name": "Optimierung von Funktionenscharen",
    "stufe": 8,
    "jahr": 1,
    "bereich": "A",
@@ -562,7 +562,7 @@
     },
     {
      "text": "Extremwertprobleme mit Nebenbedingungen bearbeiten",
-     "beispiel": ""
+     "beispiel": "Wie groß ist die Fläche eines REchtecks, wenn der Umfang 20 Meter ist?"
     }
    ]
   },
