@@ -79,19 +79,19 @@
    "kompetenzen": [
     {
      "text": "Brüche und Prozente",
-     "beispiel": ""
+     "beispiel": "Was ergbit 1/2 + 1/3?"
     },
     {
      "text": "Potenzgesetze",
-     "beispiel": ""
+     "beispiel": " Was ergibt (a²)³ und a² * a³ ?"
     },
     {
      "text": "Wurzeln als Potenzen",
-     "beispiel": ""
+     "beispiel": "Warum steht ein Bruch im Exponenten?"
     },
     {
      "text": "Logarithmus und Logarithmengesetze",
-     "beispiel": ""
+     "beispiel": "Wofür braucht man log(a/b) = log (a) - log (b)?"
     }
    ]
   },
@@ -108,23 +108,23 @@
    "kompetenzen": [
     {
      "text": "Winkel, Dreiecke, Pythagoras",
-     "beispiel": ""
+     "beispiel": "Was ist ein spitzer Winkel? Was ist die Kathete?"
     },
     {
-     "text": "Strahlensätze, Ähnlichkeit",
+     "text": "Mittelsenkrechte und Winkelhalbierende",
      "beispiel": ""
     },
     {
      "text": "Flächen und Volumina",
-     "beispiel": ""
+     "beispiel": "Was ist ein Trapez? Wie berechnet man ein Prisma?"
     },
     {
      "text": "Sinus, Kosinus, Tangens im Dreieck",
-     "beispiel": ""
+     "beispiel": "In welcehm Dreieck darf man das Anwenden?"
     },
     {
      "text": "Punkte in zweidimensionalen Koordinatensystemen eintragen und ablesen",
-     "beispiel": ""
+     "beispiel": " Was ist der Unterschied zwischen (5|7) und (7|5)?"
     },
     {
      "text": "Abstände im Koordinatensystem bestimmen",
@@ -132,13 +132,13 @@
     },
     {
      "text": "Einfache geometrische Objekte koordinatisieren",
-     "beispiel": ""
+     "beispiel": "Was ergbit sich aus den Punkten A(0|2), B(2|4), C(0|6) und D(-2|4)?"
     }
    ]
   },
   {
    "id": "term",
-   "name": "Terme und Gleichungen",
+   "name": "Terme und Gleichungen, einfache Funktionen",
    "stufe": 2,
    "jahr": 0,
    "bereich": "B",
@@ -149,30 +149,30 @@
    "kompetenzen": [
     {
      "text": "Terme umformen, zusammenfassen und vereinfachen",
-     "beispiel": ""
+     "beispiel": "Was ergibt 2x+2x+3x-12y?"
     },
     {
-     "text": "distributiv Gesetz: Ausklammern, Faktorisieren",
-     "beispiel": "a(b+c)=ab+ac"
+     "text": "Distributiv-Gesetz: Ausklammern, Faktorisieren",
+     "beispiel": "Was ergibt sich aus 2(x+3) mit a(b+c)=ab+ac?"
     },
     {
-     "text": "Lineare und quadratische Gleichungen (pq-Formel)",
-     "beispiel": "Löse x² − 4x − 5 = 0. Es ist p = −4 und q = −5, also x = 2 ± √(4 + 5) = 2 ± 3. Lösungen: x₁ = 5 und x₂ = −1."
+     "text": "quadratische Gleichungen lösen",
+     "beispiel": "Löse x² − 4x − 5 = 0. Lösungen: x₁ = 5 und x₂ = −1?"
     },
     {
-     "text": "Substitution bei Gleichungen höheren Grades",
-     "beispiel": ""
+     "text": "Lineare Gleichungen lösen",
+     "beispiel": "2x+3 = 5x-4"
     },
     {
-     "text": "Ungleichungen lösen",
-     "beispiel": ""
+     "text": "einfache Gleichungssysteme",
+     "beispiel": "Welche Lösungen haben 2x+3y=4 und y=2x+1?"
     }
    ]
   },
-  {
+   {
    "id": "fkt",
    "name": "Funktionen und Transformationen",
-   "stufe": 3,
+   "stufe": 2,
    "jahr": 0,
    "bereich": "A",
    "baut_auf": [
@@ -182,27 +182,27 @@
    "kompetenzen": [
     {
      "text": "Funktionsbegriff, Definitions- und Wertemenge",
-     "beispiel": ""
+     "beispiel": "Welche Argumente darf man in f(x)=x² einsetzen? Welche Funktionswerte erhält man?"
     },
     {
-     "text": "Lineare und quadratische Funktionen",
-     "beispiel": ""
+     "text": "lineare und quadratische Funktionen",
+     "beispiel": "Wie sieht der Graph der Funktionen aus? Was sind Nullstellen?"
     },
     {
      "text": "Potenzfunktionen",
-     "beispiel": ""
+     "beispiel": "Was ist ein Polynom? Was sind Monome?"
     },
     {
      "text": "Verschieben, Strecken, Spiegeln",
-     "beispiel": ""
+     "beispiel": "Welche Wirkung haben die Parameter der Funktion f(x)=-0,5x²+2x-3?"
     },
     {
      "text": "Symmetrie (achsensym. / punktsym.)",
-     "beispiel": ""
+     "beispiel": "Ist eine  quadratische Funktion punktsymmetrisch?"
     },
     {
      "text": "Verkettung und Umkehrfunktion",
-     "beispiel": ""
+     "beispiel": "Was ist die Umkehrung von x² oder sin(x)?"
     }
    ]
   },
@@ -218,30 +218,30 @@
    "nur_eA": false,
    "kompetenzen": [
     {
-     "text": "Relative Häufigkeit, Mittelwert, Median, Streuung",
-     "beispiel": ""
+     "text": "relative Häufigkeit, Mittelwert, Median, Streuung",
+     "beispiel": "Was ist ein Notendurchschnitt? Wie weit ist die Spannweite?"
     },
     {
      "text": "Laplace-Wahrscheinlichkeit",
-     "beispiel": ""
+     "beispiel": "Ist eine unfaire Münze ein Lapalce-Experiment?"
     },
     {
      "text": "Baumdiagramm und Pfadregeln",
-     "beispiel": ""
+     "beispiel": "Wann wird die 2. Pfadregel angewendet?"
     },
     {
      "text": "Zählen: n!, Binomialkoeffizient",
-     "beispiel": ""
+     "beispiel": "Wie viele Möglichkeiten gibt es bei einer Kombination?"
     },
     {
      "text": "Daten tabellarisch und grafisch darstellen",
-     "beispiel": ""
+     "beispiel": "Was ist ein Box-Plot?"
     }
    ]
   },
   {
    "id": "ganz",
-   "name": "Funktionstypen: ganzrational, gebrochen-rational, Wurzel",
+   "name": "Funktionstypen: ganzrational, gebrochen-rational, trigonometrisch, Wurzel",
    "stufe": 4,
    "jahr": 1,
    "bereich": "A",
@@ -254,36 +254,36 @@
    "kompetenzen": [
     {
      "text": "Ganzrationale Funktionen darstellen und in Sachzusammenhängen anwenden",
-     "beispiel": ""
+     "beispiel": "Wie werden Polynome verwendet Querschnitte darzustellen?"
     },
     {
      "text": "Einfache gebrochen-rationale Funktionen darstellen und anwenden",
-     "beispiel": ""
+     "beispiel": "Wie sieht f(x) = -1/x² aus?"
     },
     {
      "text": "Einfache Wurzelfunktionen darstellen und anwenden",
-     "beispiel": ""
+     "beispiel": "Wie sieht f(x)= √(x-2) aus?"
     },
     {
      "text": "Definitionsbereich und Wertebereich bestimmen und im Kontext deuten",
-     "beispiel": ""
+     "beispiel": "Welchen Definitions- und Wertebereich hat f(x) = √(x - 2)?\nWas bedeuten diese Bereiche, wenn x die Zeit und f(x) die Höhe eines Wasserstands beschreibt?"
     },
     {
      "text": "Auswirkungen von Parameteränderungen auf den Graphen beschreiben",
-     "beispiel": ""
+     "beispiel": "Wie verändert sich der Graph von f(x) = 2(x - 3)³ + 1, wenn man die Parameter 2, 3 oder 1 verändert?"
     },
     {
      "text": "Funktionale Modelle erstellen, interpretieren und beurteilen",
-     "beispiel": ""
+     "beispiel": "Ein Tank enthält anfangs 100 Liter Wasser. Pro Minute fließen 5 Liter hinzu. Stelle eine Funktion für den Wasserinhalt auf. Wie viel Wasser ist nach 8 Minuten im Tank?"
     },
     {
      "text": "Achsensymmetrie zur y-Achse und Punktsymmetrie zum Ursprung an Funktionstermen erkennen",
-     "beispiel": ""
+     "beispiel": "Welche der Funktionen ist achsensymmetrisch zur y-Achse, welche punktsymmetrisch zum Ursprung: f(x) = x⁴ - 2x², g(x) = x³ - 2x und h(x) = x² + x?"
     },
     {
      "text": "Im erhöhten Anforderungsniveau Symmetrie rechnerisch mithilfe von f(x)=f(-x) bzw. f(x)=-f(-x) nachweisen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Welech Symmetrie leigt vor, wenn f(x) = -f(-x)?"
     }
    ]
   },
@@ -302,32 +302,28 @@
    "kompetenzen": [
     {
      "text": "Koeffizienten ganzrationaler Funktionen mithilfe linearer Gleichungssysteme bestimmen (Steckbriefaufgaben)",
-     "beispiel": ""
+     "beispiel": "Was ist das Gauß-Verfahren?"
     },
     {
      "text": "Quadratische Gleichungen mit geeigneten Verfahren lösen",
-     "beispiel": ""
+     "beispiel": "Was kann man nutzen wenn man 2x²+3x-4 = 0 lösen will?"
     },
     {
      "text": "Grundlegende algebraische Umformungen zum Lösen von Gleichungen nutzen",
-     "beispiel": ""
+     "beispiel": "Was ist das Distributiv Gesetz?"
     },
-    {
-     "text": "Gleichungen tabellarisch lösen",
-     "beispiel": ""
-    },
-    {
+        {
      "text": "Gleichungen graphisch lösen",
-     "beispiel": ""
+     "beispiel": "Was bestimmt man den Schnittpunkt im Koordinatensystem?"
     },
     {
      "text": "Biquadratische Gleichungen durch Substitution lösen",
-     "beispiel": ""
+     "beispiel": "Löse x⁴ − 4x² − 5 = 0."
     },
     {
      "text": "Gleichungen in Abhängigkeit von Parametern lösen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Was ist die Lösung von x³-x²+ax = 0"
     }
    ]
   },
@@ -346,15 +342,15 @@
    "kompetenzen": [
     {
      "text": "Verhalten ganzrationaler und einfacher gebrochen-rationaler Funktionen im Unendlichen beschreiben",
-     "beispiel": ""
+     "beispiel": "Was passiert mit der Funktion (x³ oder 1/x), wenn man sehr kleine oder sehr große Argumente einsetzt?"
     },
     {
      "text": "Senkrechte und waagerechte Asymptoten bestimmen",
-     "beispiel": ""
+     "beispiel": "Wie verläuft 1/x²?"
     },
     {
      "text": "Abschnittsweise definierte Funktionen auf Sprung- und Knickfreiheit untersuchen",
-     "beispiel": ""
+     "beispiel": "Was ist ein Sprung?"
     }
    ]
   },
