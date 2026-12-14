@@ -496,7 +496,7 @@
    "kompetenzen": [
     {
      "text": "Flächeninhalte unter Funktionsgraphen als Bestandsänderungen in Sachzusammenhängen interpretieren",
-     "beispiel": ""
+     "beispiel": "Der Flächeninhalt unter der Kurve entspricht dem zurückgelegten Weg beim Weg-Zeit-Gesetz."
     },
     {
      "text": "Flächeninhalte unter Funktionsgraphen abschätzen",
@@ -508,11 +508,11 @@
     },
     {
      "text": "Den Übergang von Unter- und Obersummen zum bestimmten Integral beschreiben",
-     "beispiel": ""
+     "beispiel": "Nur wenn Ober- und Untersumme gleich sind, spricht man vom Integral."
     },
     {
      "text": "Bestimmte Integrale als Bestandsänderungen interpretieren",
-     "beispiel": ""
+     "beispiel": "Wie voll ist die Wanne, wenn 10 l pro Minute hineinflißen?"
     },
     {
      "text": "Stammfunktionen bestimmen",
@@ -520,11 +520,11 @@
     },
     {
      "text": "Den Zusammenhang zwischen Ableitung und Integralfunktion nutzen",
-     "beispiel": ""
+     "beispiel": "Nur wenn F'(x) = f(x) ist, dann ..."
     },
     {
      "text": "Den Hauptsatz der Differential- und Integralrechnung anwenden",
-     "beispiel": ""
+     "beispiel": "Das Integral berechnet sich durch F(b) - F(a)."
     }
    ]
   },
@@ -581,16 +581,16 @@
    "kompetenzen": [
     {
      "text": "Flächeninhalte und Flächenbilanzen in Sachzusammenhängen deuten",
-     "beispiel": ""
+     "beispiel": "Ein Wasserbecken wird über mehrere Stunden befüllt und entleert. Was bedeutet der Wert des Integrals der Änderungsrate in diesem Zusammenhang?"
     },
     {
      "text": "Mittelwert einer Funktion bestimmen und interpretieren",
-     "beispiel": ""
+     "beispiel": "Die Außentemperatur wird über 24 Stunden durch eine Funktion beschrieben. Wie lässt sich daraus die durchschnittliche Temperatur des Tages berechnen?"
     },
     {
      "text": "Rotationsvolumen bestimmen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Der Graphen von f(x) = √x im Intervall [0; 4] rotiert um die x-Achse. Welcher Körper entsteht und wie kann sein Volumen berechent werden?"
     }
    ]
   },
@@ -612,59 +612,59 @@
    "kompetenzen": [
     {
      "text": "Winkel im Bogenmaß verstehen und verwenden",
-     "beispiel": ""
+     "beispiel": "Wie groß ist ein Winkel von 120° im Bogenmaß?"
     },
     {
      "text": "Funktionen der Form a·sin(bx+c)+d und a·cos(bx+c)+d darstellen und anwenden",
-     "beispiel": ""
+     "beispiel": "Wie sieht die Funktionsgleichung einer Sinusfunktion mit Amplitude 3, Periodenlänge π und Verschiebung um 2 nach oben aus?"
     },
     {
      "text": "Besonderheiten von Sinus- und Kosinusfunktionen in Sachzusammenhängen nutzen",
-     "beispiel": ""
+     "beispiel": "Warum eignet sich eine Sinusfunktion zur Beschreibung der Höhe einer Gondel in einem Riesenrad?"
     },
     {
      "text": "Auswirkungen von Parameteränderungen auf Graphen beschreiben",
-     "beispiel": ""
+     "beispiel": "Was passiert mit der Periodenlänge von f(x) = sin(2x), wenn der Faktor 2 verdoppelt wird?"
     },
     {
      "text": "Modelle mit Sinus- und Kosinusfunktionen erstellen, interpretieren und beurteilen",
-     "beispiel": ""
+     "beispiel": "Ein Riesenrad hat einen Durchmesser von 36 m. Eine Gondel befindet sich zu Beginn auf der niedrigsten Position und benötigt 60 Sekunden für eine vollständige Umdrehung. Wie lässt sich ihre Höhe in Abhängigkeit von der Zeit durch eine Sinusfunktion beschreiben?"
     },
     {
      "text": "Achsensymmetrie und Punktsymmetrie an Sinus- und Kosinusfunktionen erkennen und nutzen",
-     "beispiel": ""
+     "beispiel": "An welcher Achse ist der Graph von cos(x) achsensymmetrisch?"
     },
     {
      "text": "Ableitungen der Sinus- und Kosinusfunktion kennen und nutzen",
-     "beispiel": ""
+     "beispiel": "Was ist die Ableitung von f(x) = sin(x)?"
     },
     {
      "text": "Stammfunktionen der Sinus- und Kosinusfunktion bestimmen",
-     "beispiel": ""
+     "beispiel": "Welche Stammfunktion hat f(x) = cos(x)"
     },
     {
      "text": "Flächeninhalte und bestimmte Integrale bei Sinus- und Kosinusfunktionen deuten und berechnen",
-     "beispiel": ""
+     "beispiel": "Welchen Wert hat das bestimmte Integral von sin(x) im Intervall [0; π] und was beschreibt dieser Wert geometrisch?"
     },
     {
      "text": "Funktionsscharen mit Sinus- und Kosinusfunktionen in Sachzusammenhängen nutzen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Wie verändert sich die maximale Höhe einer Riesenradgondel, wenn du den Parameter d in f(x) = a·sin(x)+d veränderst?"
     },
     {
      "text": "Verkettungen und Verknüpfungen mit Funktionen aus Modul 1.1 untersuchen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Wie lautet die verkettete Funktion g(f(x)), wenn f(x) = sin(x) und g(x) = x² ist?"
     },
     {
      "text": "Nullstellen, Extrem- und Wendepunkte von trigonometrischen Funktionsscharen parameterabhängig bestimmen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Wie hängen die Nullstellen von fₐ(x) = sin(x)+a vom Parameter a ab?"
     },
     {
      "text": "Einfache Fallunterscheidungen bei trigonometrischen Funktionsscharen durchführen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Für welche Werte von a besitzt fₐ(x) = a·sin(x) die Nullstelle x = 0?"
     }
    ]
   },
@@ -686,76 +686,76 @@
    "kompetenzen": [
     {
      "text": "Wachstums- und Veränderungsprozesse mithilfe von e-Funktionen mit linearen Exponenten modellieren",
-     "beispiel": ""
+     "beispiel": "Eine Bakterienkultur verdoppelt sich alle drei Stunden. Wie kannst du ihre Anzahl in Abhängigkeit von der Zeit durch eine e-Funktion beschreiben?"
     },
     {
      "text": "Graphen von e-Funktionen darstellen und ihren prinzipiellen Verlauf beschreiben",
-     "beispiel": ""
+     "beispiel": "Wie verläuft der Graph der Funktion f(x) = eˣ und durch welchen besonderen Punkt geht er?"
     },
     {
      "text": "Asymptotisches Verhalten von e-Funktionen beschreiben",
-     "beispiel": ""
+     "beispiel": "Welchem Wert nähert sich f(x) = e⁻ˣ für immer größer werdende x an?"
     },
     {
      "text": "Die Eulersche Zahl e mithilfe digitaler Mathematikwerkzeuge bestimmen",
-     "beispiel": ""
+     "beispiel": "Wie kannst du mit einem digitalen Mathematikwerkzeug den Wert der Eulerschen Zahl e näherungsweise bestimmen?"
     },
     {
      "text": "Parameteränderungen und ihre Auswirkungen auf den Graphen beschreiben",
-     "beispiel": ""
+     "beispiel": "Wie verändert sich der Graph von f(x) = eˣ, wenn du ihn durch g(x) = 2 · eˣ ersetzt?"
     },
     {
      "text": "Modelle mit e-Funktionen erstellen, interpretieren und beurteilen",
-     "beispiel": ""
+     "beispiel": "Ein Medikament wird im Körper abgebaut. Wie kannst du den zeitlichen Verlauf der Wirkstoffmenge durch eine e-Funktion modellieren?"
     },
     {
      "text": "Funktionswerte von e-Funktionen berechnen",
-     "beispiel": ""
+     "beispiel": "Welchen Funktionswert hat f(x) = 3 · e²ˣ an der Stelle x = 1?"
     },
     {
      "text": "Umgekehrte Fragestellungen mithilfe des natürlichen Logarithmus lösen",
-     "beispiel": ""
+     "beispiel": "Nach welcher Zeit hat sich eine Bakterienkultur gemäß N(t) = 100 · e⁰·⁵ᵗ auf 500 Bakterien vergrößert?"
     },
     {
      "text": "Ergebnisse in Anwendungskontexten interpretieren",
-     "beispiel": ""
+     "beispiel": "Ein Bakterienbestand hat eine Verdopplungszeit von 5 Stunden. Was bedeutet das für die Anzahl der Bakterien nach 5 Stunden?"
     },
     {
      "text": "Ableitungsfunktionen der e-Funktion und ihrer Verkettungen mit linearen Funktionen bestimmen",
-     "beispiel": ""
+     "beispiel": "Wie lautet die Ableitung von f(x) = e³ˣ?"
     },
     {
      "text": "Einfache additive und multiplikative Verknüpfungen mit ganzrationalen Funktionen ableiten",
-     "beispiel": ""
+     "beispiel": "Wie lautet die Ableitung von f(x) = x² · eˣ?"
     },
     {
      "text": "Funktionsscharen mit e-Funktionen zur Problemlösung nutzen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Wie hängt die Halbwertszeit der Funktion fₐ(t) = e⁻ᵃᵗ vom Parameter a ab?"
     },
     {
      "text": "e-Funktionen und einfache ln-Funktionen sowie deren Verkettungen und Verknüpfungen untersuchen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Wie lautet die Ableitung der Funktion f(x) = ln(e²ˣ + 1)?"
     },
     {
      "text": "Nullstellen, Extrem- und Wendepunkte von Funktionsscharen parameterabhängig bestimmen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Für welchen Wert des Parameters a besitzt fₐ(x) = eˣ − ax eine Extremstelle?"
     },
     {
      "text": "Einfache Fallunterscheidungen bei Funktionsscharen durchführen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Für welche Werte von a besitzt fₐ(x) = eˣ + a genau eine Nullstelle?"
     },
     {
      "text": "Bestimmte Integrale von e-Funktionen mit linearen Exponenten als Bestandsänderungen berechnen",
-     "beispiel": ""
+     "beispiel": "Eine Zuflussrate wird durch r(t) = 2 · e⁰·⁵ᵗ beschrieben. Wie viel Wasser fließt in den ersten zwei Stunden insgesamt zu?"
     },
     {
      "text": "Die ln-Funktion als Stammfunktion einfacher gebrochen-rationaler Funktionen nutzen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Welche Stammfunktion hat f(x) = 1 / (2x + 3)?"
     }
    ]
   },
@@ -774,39 +774,39 @@
    "kompetenzen": [
     {
      "text": "Relative Häufigkeit und Wahrscheinlichkeit unterscheiden",
-     "beispiel": ""
+     "beispiel": "Bei 100 Würfen mit einem Würfel fällt 18-mal eine Sechs. Ist 18 % die Wahrscheinlichkeit oder die absolute Häufigkeit für eine Sechs?"
     },
     {
      "text": "Gesetz der großen Zahlen kennen und nutzen",
-     "beispiel": ""
+     "beispiel": "Warum nähert sich die relative Häufigkeit einer Sechs bei immer mehr Würfen eines Würfels der Wahrscheinlichkeit von 1/6 an?"
     },
     {
      "text": "Zufallsexperimente durch Ergebnis- und Ereignismengen beschreiben",
-     "beispiel": ""
+     "beispiel": "Wie lautet die Ereignismenge für das Ereignis „Es fällt eine gerade Zahl“, wenn ein normaler Würfel einmal geworfen wird?"
     },
     {
      "text": "Zufallsexperimente mithilfe von Baumdiagrammen beschreiben",
-     "beispiel": ""
+     "beispiel": "Wie sieht ein Baumdiagramm für zweimaliges Ziehen einer Kugel mit Zurücklegen aus einem Beutel mit drei roten und zwei blauen Kugeln aus?"
     },
     {
      "text": "Empirische, subjektive und theoretische (Laplace-)Wahrscheinlichkeitskonzepte nutzen",
-     "beispiel": ""
+     "beispiel": "Wie kannst du die Wahrscheinlichkeit bestimmen, mit einem Würfel eine Sechs zu würfeln, wenn du keine Versuchsergebnisse hast und alle Seiten gleich wahrscheinlich sind?"
     },
     {
      "text": "Baumdiagramme und Vierfeldertafeln zur Bestimmung bedingter Wahrscheinlichkeiten nutzen",
-     "beispiel": ""
+     "beispiel": "In einer Klasse tragen 12 von 20 Mädchen eine Brille. Wie groß ist die Wahrscheinlichkeit, dass eine zufällig ausgewählte Person eine Brille trägt, wenn bekannt ist, dass sie ein Mädchen ist?"
     },
     {
      "text": "Den Satz von Bayes anwenden",
-     "beispiel": ""
+     "beispiel": "Ein medizinischer Test ist bei Erkrankten zu 95 % positiv und bei Gesunden zu 10 % positiv. Wie kannst du berechnen, wie wahrscheinlich eine Erkrankung bei einem positiven Testergebnis ist?"
     },
     {
      "text": "Ereignisse auf stochastische Unabhängigkeit untersuchen",
-     "beispiel": ""
+     "beispiel": "Sind die Ereignisse „Es fällt eine gerade Zahl“ und „Es fällt eine Zahl größer als 3“ beim einmaligen Würfeln unabhängig?"
     },
     {
      "text": "Simulationen zur Untersuchung stochastischer Situationen verwenden",
-     "beispiel": ""
+     "beispiel": "Wie kannst du mithilfe einer Computersimulation untersuchen, wie häufig beim zweimaligen Würfeln mindestens eine Sechs fällt?"
     }
    ]
   },
@@ -825,35 +825,35 @@
    "kompetenzen": [
     {
      "text": "Arithmetisches Mittel und Erwartungswert unterscheiden",
-     "beispiel": ""
+     "beispiel": "Bei zehn Würfen eines Würfels beträgt die durchschnittlich geworfene Augenzahl 3,8. Ist das bereits der Erwartungswert des Würfels?"
     },
     {
      "text": "Häufigkeits- und Wahrscheinlichkeitsverteilungen in unterschiedlichen Darstellungen, z. B. Histogrammen, darstellen",
-     "beispiel": ""
+     "beispiel": "Was ist ein Histogram? und wie unterscheidet es sich von einem Säulendiagramm?"
     },
     {
      "text": "Darstellungen von Verteilungen interpretieren und ihre Angemessenheit beurteilen",
-     "beispiel": ""
+     "beispiel": "Was kannst du aus einem Histogramm über die Häufigkeit und Verteilung der Messwerte ablesen?"
     },
     {
      "text": "Lage- und Streumaße empirischer Daten und Wahrscheinlichkeitsverteilungen bestimmen und deuten",
-     "beispiel": ""
+     "beispiel": "Zwei Klassen schreiben dieselbe Mathematikarbeit. Wie kannst du anhand von Median und Spannweite vergleichen, wie die Klassen abgeschnitten haben?"
     },
     {
      "text": "Varianz und Standardabweichung bestimmen und interpretieren",
-     "beispiel": ""
+     "beispiel": "Zwei Datensätze haben denselben Mittelwert, aber unterschiedliche Standardabweichungen. Was sagt dir das über die Verteilung der Werte?"
     },
     {
      "text": "Daten aus Texten und Darstellungen entnehmen und ihre Plausibilität stochastisch prüfen",
-     "beispiel": ""
+     "beispiel": "Ein Bericht behauptet, dass bei 20 Würfen eines Würfels 18-mal eine Sechs gefallen ist. Wie kannst du beurteilen, ob dieses Ergebnis plausibel ist?"
     },
     {
      "text": "Wahrscheinlichkeitsbasierte Aussagen beurteilen und geeignete Schlüsse ziehen",
-     "beispiel": ""
+     "beispiel": "Ein Wetterbericht sagt für morgen eine Regenwahrscheinlichkeit von 80 % voraus. Bedeutet das, dass es an 80 % des Tages regnen wird?"
     },
     {
      "text": "Stochastische Modelle erstellen, interpretieren und beurteilen",
-     "beispiel": ""
+     "beispiel": "Ein Glücksrad hat drei gleich große Felder mit unterschiedlichen Gewinnen. Wie kannst du ein Wahrscheinlichkeitsmodell für den möglichen Gewinn eines Spiels erstellen?"
     }
    ]
   },
@@ -873,39 +873,39 @@
    "kompetenzen": [
     {
      "text": "Zufallsexperimente mit diskreten Zufallsgrößen und Wahrscheinlichkeitsverteilungen beschreiben",
-     "beispiel": ""
+     "beispiel": "Ein Würfel wird dreimal geworfen. Welche Werte kann die Zufallsgröße X annehmen, die zählt, wie oft eine Sechs fällt?"
     },
     {
      "text": "Charakteristische Eigenschaften von Wahrscheinlichkeitsverteilungen nutzen",
-     "beispiel": ""
+     "beispiel": "Warum muss die Summe aller Wahrscheinlichkeiten einer Wahrscheinlichkeitsverteilung 1 ergeben?"
     },
     {
      "text": "Die Formel für die Wahrscheinlichkeitsverteilung einer binomialverteilten Zufallsgröße begründen",
-     "beispiel": ""
+     "beispiel": "Warum gibt es für genau drei Treffer bei fünf unabhängigen Versuchen mehrere mögliche Reihenfolgen?"
     },
     {
      "text": "Die Binomialverteilung zur stochastischen Modellierung nutzen",
-     "beispiel": ""
+     "beispiel": "Bei einem Multiple-Choice-Test ist die Wahrscheinlichkeit für eine richtige Antwort 25 %. Wie lässt sich die Anzahl richtiger Antworten bei 20 Fragen modellieren?"
     },
     {
      "text": "Einzelwahrscheinlichkeiten und kumulierte Wahrscheinlichkeiten mithilfe digitaler Werkzeuge oder Tabellen bestimmen",
-     "beispiel": ""
+     "beispiel": "Wie groß ist bei X ~ B(20; 0,3) die Wahrscheinlichkeit für höchstens fünf Treffer?"
     },
     {
      "text": "Erwartungswert und Standardabweichung einer binomialverteilten Zufallsgröße berechnen und nutzen",
-     "beispiel": ""
+     "beispiel": "Welche Werte ergeben sich für Erwartungswert und Standardabweichung bei X ~ B(100; 0,4)?"
     },
     {
      "text": "Sigma-Regeln für Wahrscheinlichkeitsaussagen bei binomialverteilten Zufallsgrößen nutzen",
-     "beispiel": ""
+     "beispiel": "In welchem Bereich liegen bei einer Binomialverteilung ungefähr 95 % aller möglichen Ergebnisse, wenn Erwartungswert und Standardabweichung bekannt sind?"
     },
     {
      "text": "Stochastische Modelle erstellen, interpretieren und beurteilen",
-     "beispiel": ""
+     "beispiel": "Ein Hersteller gibt an, dass 5 % seiner Produkte fehlerhaft sind. Wie lässt sich die Anzahl fehlerhafter Produkte in einer Stichprobe von 50 Stück modellieren?"
     },
     {
      "text": "Die Übertragbarkeit von Stichprobeneigenschaften auf die Grundgesamtheit problematisieren",
-     "beispiel": ""
+     "beispiel": "In einer Umfrage unter 100 Schülerinnen und Schülern geben 70 % an, täglich soziale Medien zu nutzen. Inwiefern lässt sich dieses Ergebnis auf alle Schülerinnen und Schüler übertragen?"
     }
    ]
   },
@@ -925,17 +925,17 @@
     {
      "text": "Ein- und zweiseitige Hypothesentests durchführen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Ein Hersteller behauptet, dass höchstens 5 % seiner Produkte fehlerhaft sind. Wie kannst du mit einer Stichprobe von 100 Produkten prüfen, ob der Fehleranteil tatsächlich höher ist?"
     },
     {
      "text": "Null- und Alternativhypothesen formulieren und Tests konzipieren",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Ein Getränkehersteller behauptet, dass seine Flaschen durchschnittlich 500 ml enthalten. Wie formulierst du einen Hypothesentest, um eine systematische Über- oder Unterfüllung nachzuweisen?"
     },
     {
      "text": "Fehler erster und zweiter Art untersuchen und die Unsicherheit von Tests beurteilen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Was bedeutet es für einen Hypothesentest, wenn die Nullhypothese abgelehnt wird, obwohl sie in Wirklichkeit richtig ist?"
     }
    ]
   },
@@ -954,24 +954,19 @@
    "nur_eA": true,
    "kompetenzen": [
     {
-     "text": "Normalverteilte Zufallsgrößen zur Modellierung und für Wahrscheinlichkeitsaussagen nutzen",
-     "eA": true,
-     "beispiel": ""
-    },
-    {
      "text": "Wahrscheinlichkeiten der Normalverteilung mithilfe digitaler Werkzeuge oder Tabellen bestimmen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Eine Zufallsgröße ist normalverteilt mit μ = 100 und σ = 15. Wie groß ist die Wahrscheinlichkeit für einen Wert zwischen 85 und 115?"
     },
     {
      "text": "Diskrete und stetige Zufallsgrößen am Beispiel von Binomial- und Normalverteilung unterscheiden",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Warum ist die Anzahl richtiger Antworten in einem Test eine diskrete, die Körpergröße einer Person dagegen eine stetige Zufallsgröße?"
     },
     {
      "text": "Eine Binomialverteilung mithilfe einer Normalverteilung approximieren",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Wie kannst du die Wahrscheinlichkeit für mindestens 40 Treffer bei X ~ B(100; 0,4) näherungsweise mithilfe einer Normalverteilung bestimmen?"
     }
    ]
   },
