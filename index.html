@@ -6,10 +6,11 @@
 <meta name="description" content="Interaktiver 3D-Skillbaum Mathematik der Hamburger Abiturienten (Hamburg, gA und eA). Der Skillbaum zeigt dir, was du schon draufhast, welche Fähigkeiten noch fehlen und welche Herausforderungen als Nächstes auf dich warten. Drehbares Netz, aufklappbare Kompetenzlisten und eine Abhak-Checkliste für den Lernstand.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="fuchs-logo.png">
 </head>
 <body>
 <header><div class="eyebrow">Mission Control · Mathematik Hamburg</div><h1>Skillbaum Mathe-Abitur</h1><p>Der Skillbaum zeigt dir, was du schon draufhast, welche Fähigkeiten noch fehlen und welche Herausforderungen als Nächstes auf dich warten.</p></header>
-<div class="bar"><button id="ga" aria-pressed="false">Niveau: eA</button><button id="reset">Ansicht zurücksetzen</button><button id="todo-btn" aria-pressed="false">Nächste Mission</button><button id="prn">Druckansicht</button><span class="seg" aria-label="Wahlpflichtmodul"><button class="wb on" data-w="">Beide Wahlmodule</button><button class="wb" data-w="6">Geometrie-Modul</button><button class="wb" data-w="7">Algebra-Modul</button></span><span class="seg"><button class="jb on" data-j="">Alle Stufen</button><button class="jb" data-j="0">Grundlagen</button><button class="jb" data-j="1">Studienstufe 1</button><button class="jb" data-j="2">Studienstufe 2</button></span></div>
+<div class="bar"><a class="back" href="https://ichwillzocken.com/mathelanding">← Zur Landing Page</a><button id="ga" aria-pressed="false">Niveau: eA</button><button id="reset">Ansicht zurücksetzen</button><button id="todo-btn" aria-pressed="false">Nächste Mission</button><button id="prn">Druckansicht</button><span class="seg" aria-label="Wahlpflichtmodul"><button class="wb on" data-w="">Beide Wahlmodule</button><button class="wb" data-w="6">Geometrie-Modul</button><button class="wb" data-w="7">Algebra-Modul</button></span><span class="seg"><button class="jb on" data-j="">Alle Stufen</button><button class="jb" data-j="0">Grundlagen</button><button class="jb" data-j="1">Studienstufe 1</button><button class="jb" data-j="2">Studienstufe 2</button></span></div>
 <main>
 <div class="pod"><div class="cap"><span class="led"></span><span>Monitor MATH-01</span><span id="tm"></span></div>
 <div id="stage"><canvas id="cv" aria-label="Drehbares 3D-Netz der Abiturthemen"></canvas>
@@ -22,6 +23,7 @@
 <div id="pdlg" hidden role="dialog" aria-modal="true" aria-labelledby="pdh"><div class="box fr"><h2 id="pdh">Druckansicht</h2><p class="note">Wähle die Themen für den Ausdruck. Die aktiven Filter (Niveau, Wahlmodul) gelten mit.</p><div id="plist"></div><label class="opt"><input type="checkbox" id="popen"> Nur Kompetenzen, die noch nicht sicher sind</label><div class="row"><button id="pgo" class="on">Drucken</button><button id="pno">Abbrechen</button></div></div></div>
 <div id="print"></div>
 <nav class="footer-nav">
+    <a class="logo" href="https://ichwillzocken.com" aria-label="ichwillzocken.com"><img src="fuchs-logo.png" alt="Fuchs-Logo" width="44" height="49"></a>
     <div class="nav-links">
         <a href="https://ichwillzocken.com/support" class="nav-link">Support</a>
         <a href="https://ichwillzocken.com/dev" class="nav-link">Developer</a>

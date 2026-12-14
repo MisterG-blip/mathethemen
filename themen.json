@@ -50,19 +50,19 @@
    "kompetenzen": [
     {
      "text": "ℕ, ℤ, ℚ, ℝ unterscheiden",
-     "beispiel": ""
+     "beispiel": "Zu welcher Zahlenmenge gehören −3, 0, ½ und √2?"
     },
     {
      "text": "Zahlengerade und Intervalle",
-     "beispiel": ""
+     "beispiel": "Wie kann man alle Zahlen zwischen −2 und 5 einschließlich der Grenzen als Intervall angeben?"
     },
     {
      "text": "Teilbarkeit, Primzahlen",
-     "beispiel": ""
+     "beispiel": "Welche Primfaktoren hat die Zahl 60 und woran erkennt man eine Primzahl?"
     },
     {
      "text": "Betrag einer Zahl",
-     "beispiel": ""
+     "beispiel": "Warum haben −5 und 5 denselben Betrag?"
     }
    ]
   },
@@ -496,35 +496,35 @@
    "kompetenzen": [
     {
      "text": "Flächeninhalte unter Funktionsgraphen als Bestandsänderungen in Sachzusammenhängen interpretieren",
-     "beispiel": "Der Flächeninhalt unter der Kurve entspricht dem zurückgelegten Weg beim Weg-Zeit-Gesetz."
+     "beispiel": "Ein Auto fährt mit wechselnder Geschwindigkeit. Was bedeutet die Fläche unter dem Geschwindigkeits-Zeit-Graphen?"
     },
     {
      "text": "Flächeninhalte unter Funktionsgraphen abschätzen",
-     "beispiel": ""
+     "beispiel": "Wie groß ist ungefähr die Fläche unter dem Graphen von f(x) = 2x + 1 zwischen x = 0 und x = 5?"
     },
     {
      "text": "Flächeninhalte mithilfe von Unter- und Obersummen näherungsweise bestimmen",
-     "beispiel": ""
+     "beispiel": "Wie lässt sich die Fläche unter einem Graphen möglichst genau annähern?"
     },
     {
      "text": "Den Übergang von Unter- und Obersummen zum bestimmten Integral beschreiben",
-     "beispiel": "Nur wenn Ober- und Untersumme gleich sind, spricht man vom Integral."
+     "beispiel": "Was passiert mit Unter- und Obersumme, wenn man die Anzahl der Rechtecke immer weiter erhöht und ihre Breite verkleinert?"
     },
     {
      "text": "Bestimmte Integrale als Bestandsänderungen interpretieren",
-     "beispiel": "Wie voll ist die Wanne, wenn 10 l pro Minute hineinflißen?"
+     "beispiel": "In eine leere Badewanne fließen 10 Minuten lang unterschiedlich viele Liter Wasser pro Minute. Wie viel Wasser ist insgesamt hineingeflossen?"
     },
     {
      "text": "Stammfunktionen bestimmen",
-     "beispiel": ""
+     "beispiel": "Welche Funktion F hat die Ableitung f(x) = 3x² + 2x?"
     },
     {
      "text": "Den Zusammenhang zwischen Ableitung und Integralfunktion nutzen",
-     "beispiel": "Nur wenn F'(x) = f(x) ist, dann ..."
+     "beispiel": "Warum ist die Änderungsrate der aufsummierten Fläche unter einem Graphen wieder die ursprüngliche Funktion?"
     },
     {
      "text": "Den Hauptsatz der Differential- und Integralrechnung anwenden",
-     "beispiel": "Das Integral berechnet sich durch F(b) - F(a)."
+     "beispiel": "Wie kann man die Fläche unter einem Funktionsgraphen mithilfe einer Stammfunktion exakt berechnen? Welche Gesetzmäßigkeit gilt?"
     }
    ]
   },
@@ -543,26 +543,26 @@
    "kompetenzen": [
     {
      "text": "Strategien zum Lösen von Optimierungsproblemen entwickeln und umsetzen",
-     "beispiel": ""
+     "beispiel": "Wie berechnen, um mit Funktionen den größtmöglichen Gewinn eines Unternehmens zu erzielen?"
     },
     {
      "text": "Nullstellen, Extrem- und Wendepunkte von Funktionsscharen parameterabhängig bestimmen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Wie verändern sich die Extrempunkte der Funktion f_a(x) = x³ − 3ax, wenn man den Parameter a verändert?"
     },
     {
      "text": "Einfache Fallunterscheidungen bei Funktionsscharen durchführen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Für welche Werte des Parameters a besitzt eine Funktion f(x) = x²- ax + 2 zwei, eine oder keine Extremstellen?"
     },
     {
      "text": "Funktionsscharen in Sachzusammenhängen nutzen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Wie verändert sich der Gewinn eines Unternehmens, wenn sich die Produktionskosten durch einen Parameter verändern?"
     },
     {
      "text": "Extremwertprobleme mit Nebenbedingungen bearbeiten",
-     "beispiel": "Wie groß ist die Fläche eines REchtecks, wenn der Umfang 20 Meter ist?"
+     "beispiel": "Ein Rechteck hat einen Umfang von 20 m. Welche Seitenlängen führen zu einer möglichst großen Fläche?"
     }
    ]
   },
@@ -985,39 +985,39 @@
    "kompetenzen": [
     {
      "text": "Vektoren im zwei- und dreidimensionalen Koordinatensystem als Zahlentupel beschreiben",
-     "beispiel": ""
+     "beispiel": "Ist ein Vektor ein Punkt?"
     },
     {
      "text": "Vektoren als Ortsvektoren, Verbindungsvektoren und Verschiebungsvektoren deuten",
-     "beispiel": ""
+     "beispiel": "Wie beschreibt man die Verschiebung vom Punkt A(2|1|0) zum Punkt B(5|3|2) als Vektor?"
     },
     {
      "text": "Räumliche Objekte mathematisch modellieren und koordinatisieren",
-     "beispiel": ""
+     "beispiel": "Wie kann man die Ecken eines Hauses oder eines Quaders durch Koordinaten im Raum beschreiben?"
     },
     {
      "text": "Mathematische Objekte im zwei- und dreidimensionalen Koordinatensystem zeichnen",
-     "beispiel": ""
+     "beispiel": "Wie zeichnet man die Punkte A(2|1|3) und B(4|3|1) und den Verbindungsvektor AB im Koordinatensystem?"
     },
     {
      "text": "Beträge von Vektoren und Streckenlängen berechnen",
-     "beispiel": ""
+     "beispiel": "Wieso denn jetzt Pythagoras aus Klasse 9?"
     },
     {
      "text": "Vektoren addieren und subtrahieren",
-     "beispiel": ""
+     "beispiel": "Wo landet man, wenn man zwei aufeinanderfolgende Verschiebungen miteinander kombiniert?"
     },
     {
      "text": "Vektoren mit einem Skalar multiplizieren",
-     "beispiel": ""
+     "beispiel": "Was passiert mit einem Vektor, wenn man ihn verdoppelt oder mit −1 multipliziert?"
     },
     {
      "text": "Vektoroperationen geometrisch veranschaulichen",
-     "beispiel": ""
+     "beispiel": "Wie lassen sich Vektoraddition, Vektorsubtraktion und skalare Multiplikation als Pfeile darstellen?"
     },
     {
      "text": "Vektoren auf Kollinearität untersuchen",
-     "beispiel": ""
+     "beispiel": "Sind die Vektoren a = (2|4|6) und b = (1|2|3) parallel?"
     }
    ]
   },
@@ -1036,19 +1036,19 @@
    "kompetenzen": [
     {
      "text": "Lineare Gleichungssysteme in Anwendungskontexten aufstellen",
-     "beispiel": ""
+     "beispiel": "Zwei Sorten Eintrittskarten kosten unterschiedlich viel. Aus den Einnahmen und der Anzahl verkaufter Karten lassen sich zwei Gleichungen aufstellen. Wie teuer ist jede Kartenart?"
     },
     {
      "text": "Geeignete Verfahren zur Lösung linearer Gleichungssysteme auswählen und anwenden",
-     "beispiel": ""
+     "beispiel": "Wie lässt sich das Gleichungssystem 2x + y = 7 und x - y = 2 am einfachsten lösen?"
     },
     {
      "text": "Das Gaußsche Eliminationsverfahren erläutern und anwenden",
-     "beispiel": ""
+     "beispiel": "Was ist das Gauß-Verfahren?"
     },
     {
      "text": "Endformen des Gauß-Verfahrens im Hinblick auf die Anzahl der Lösungstupel deuten",
-     "beispiel": ""
+     "beispiel": "Woran erkennt man bei einer Matrix, ob ein Gleichungssystem keine, genau eine oder unendlich viele Lösungen besitzt?"
     }
    ]
   },
@@ -1069,26 +1069,26 @@
    "kompetenzen": [
     {
      "text": "Geraden und Ebenen mithilfe von Vektoren analytisch beschreiben",
-     "beispiel": ""
+     "beispiel": "Wie lässt sich eine Gerade durch die Punkte A(1|2|0) und B(3|1|4) mithilfe einer Geradengleichung beschreiben?"
     },
     {
      "text": "Prüfen, ob ein Punkt auf einer Geraden oder in einer Ebene liegt",
-     "beispiel": ""
+     "beispiel": "Liegt der Punkt P(2|3|1) auf der Geraden g: x = (1|1|0) + t · (1|2|1)?"
     },
     {
      "text": "Schnittpunkte zweier Geraden berechnen",
-     "beispiel": ""
+     "beispiel": "In welchem Punkt schneiden sich die Geraden g: x = (1|0|0) + r · (1|1|0) und h: x = (2|1|0) + s · (0|−1|1)?"
     },
     {
      "text": "Lagebeziehungen zweier Geraden im Raum untersuchen",
-     "beispiel": ""
+     "beispiel": "Wann sind zwei Geraden im Raum identisch, parallel, schneiden sich oder sind windschief?"
     }
    ]
   },
   {
    "id": "mat",
    "name": "Matrizen",
-   "stufe": 4,
+   "stufe": 5,
    "jahr": 2,
    "bereich": "L",
    "modul": "7",
@@ -1101,15 +1101,15 @@
    "kompetenzen": [
     {
      "text": "Nachfolgende Zustandsvektoren mithilfe von Matrixmultiplikation bestimmen",
-     "beispiel": ""
+     "beispiel": "Ein Zustandsvektor beschreibt die Verteilung von Kunden auf zwei Geschäfte. Wie verteilt sich die Kundschaft nach einem Monat?"
     },
     {
      "text": "Eindeutig bestimmbare vorausgehende Zustandsvektoren mithilfe inverser Matrizen bestimmen",
-     "beispiel": ""
+     "beispiel": "Wie war die Verteilung der Kunden auf zwei Geschäfte im Vormonat, wenn die aktuelle Verteilung bekannt ist?"
     },
     {
      "text": "Matrixpotenzen berechnen und nutzen",
-     "beispiel": ""
+     "beispiel": "Wie lässt sich die Verteilung der Kunden nach 5 Monaten berechnen, ohne jeden einzelnen Monatsschritt auszurechnen?"
     }
    ]
   },
@@ -1128,15 +1128,15 @@
    "kompetenzen": [
     {
      "text": "Skalarprodukte berechnen und geometrisch deuten",
-     "beispiel": ""
+     "beispiel": "Wann haben 2 Vektoren einen rechten Winkel?"
     },
     {
      "text": "Winkel zwischen Vektoren mithilfe des Skalarprodukts bestimmen",
-     "beispiel": ""
+     "beispiel": "Welchen Winkel schließen die Vektoren a = (2|1|0) und b = (1|2|2) miteinander ein?"
     },
     {
      "text": "Vierecke mithilfe von Orthogonalität, Beträgen und Kollinearität untersuchen",
-     "beispiel": ""
+     "beispiel": "Gegeben sind die Eckpunkte A(0|0|0), B(4|0|0), C(4|3|0) und D(0|3|0). Welcher besondere Viereckstyp liegt vor?"
     }
    ]
   },
@@ -1157,22 +1157,22 @@
    "kompetenzen": [
     {
      "text": "Ebenengleichungen zwischen Parameterform, Normalenform und Koordinatenform umformen",
-     "beispiel": ""
+     "beispiel": "Wie sieht die Ebenengleichung E: 2x₁ + 3x₂ − x₃ = 6 in eine Parameterform aus?"
     },
     {
      "text": "Spurpunkte von Geraden und Ebenen bestimmen und nutzen",
-     "beispiel": ""
+     "beispiel": "Was sind die Spurpunkte der Ebene E: 2x₁ + 3x₂ + 6x₃ = 12?"
     },
     {
      "text": "Normalenvektoren bestimmen und nutzen",
-     "beispiel": ""
+     "beispiel": "Wie berechnet man den Normalenvektor der Ebene E: X = (0|0|−1,75) + s · (1|0|0,5) + t · (0|1|0,75)?"
     }
    ]
   },
   {
    "id": "proz",
    "name": "Übergangsprozesse",
-   "stufe": 6,
+   "stufe": 7,
    "jahr": 2,
    "bereich": "L",
    "modul": "7",
@@ -1185,33 +1185,33 @@
    "kompetenzen": [
     {
      "text": "Wachstums-, Umverteilungs- und Produktionsverflechtungsprozesse mithilfe von Übergangsgraphen, Übergangsmatrizen und Zustandsvektoren modellieren",
-     "beispiel": ""
+     "beispiel": "Wie kannst du die Verteilung von 1000 Personen auf drei Stadtteile mithilfe eines Übergangsgraphen und einer Übergangsmatrix darstellen?"
     },
     {
      "text": "Modelle anhand von Übergangsgraphen und Matrixelementen vergleichen und validieren",
-     "beispiel": ""
+     "beispiel": "Eine Übergangsmatrix gibt an, dass 30 % der Personen von Stadtteil A nach Stadtteil B wechseln. Wie kannst du überprüfen, ob dieser Wert zum zugehörigen Übergangsgraphen passt?"
     },
     {
      "text": "Modelle durch zusätzliche Einflussgrößen modifizieren",
-     "beispiel": ""
+     "beispiel": "Wie verändert sich ein Modell zur Verteilung von Pendlern auf verschiedene Verkehrsmittel, wenn zusätzlich eine neue Buslinie eingeführt wird?"
     },
     {
      "text": "Fixvektoren interpretieren",
-     "beispiel": ""
+     "beispiel": "Was bedeutet es für einen Verteilungsprozess, wenn ein Zustandsvektor ein Fixvektor der Übergangsmatrix ist?"
     },
     {
      "text": "Das Langzeitverhalten von Prozessen mithilfe digitaler Werkzeuge experimentell untersuchen",
-     "beispiel": ""
+     "beispiel": "Was ist eine Grenzmatrix und welche Bedeutung hat sie für das Langzeitverhalten eines Prozesses?"
     },
     {
-     "text": "Uneindeutige vorausgehende Zustände im erhöhten Anforderungsniveau bestimmen",
+     "text": "Uneindeutige vorausgehende Zustände bestimmen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Welche möglichen Ausgangszustände können zu einem gegebenen Folgezustand führen, wenn die Übergangsmatrix nicht umkehrbar ist?"
     },
     {
-     "text": "Fixvektoren, Grenzmatrizen und Grenzvektoren im erhöhten Anforderungsniveau bestimmen und interpretieren",
+     "text": "Fixvektoren, Grenzmatrizen und Grenzvektoren bestimmen und interpretieren",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Wie lässt sich aus den Potenzen einer Übergangsmatrix der langfristige Verteilungszustand eines Prozesses bestimmen?"
     }
    ]
   },
@@ -1231,20 +1231,20 @@
    "kompetenzen": [
     {
      "text": "Schnittpunkte von Geraden und Ebenen berechnen",
-     "beispiel": ""
+     "beispiel": "In welchem Punkt schneidet die Gerade g: X = (1|0|2) + t · (2|1|−1) die Ebene E: x₁ + x₂ + x₃ = 6?"
     },
     {
      "text": "Lagebeziehungen zwischen Gerade und Ebene untersuchen",
-     "beispiel": ""
+     "beispiel": "Wie kannst du rechnerisch feststellen, ob eine Gerade eine Ebene schneidet, in ihr liegt oder parallel zu ihr verläuft?"
     },
     {
      "text": "Winkel zwischen Geraden, zwischen Gerade und Ebene sowie zwischen Ebenen berechnen",
-     "beispiel": ""
+     "beispiel": "Wie berechnest du den Winkel zwischen der Geraden g: X = (0|0|0) + t · (1|1|0) und der Ebene E: x₃ = 0?"
     },
     {
      "text": "Lagebeziehungen zwischen zwei Ebenen untersuchen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Wie kannst du rechnerisch feststellen, ob zwei Ebenen parallel, identisch oder schneidend sind?"
     }
    ]
   },
@@ -1264,17 +1264,17 @@
    "kompetenzen": [
     {
      "text": "Einen Punkt an einer Ebene spiegeln",
-     "beispiel": ""
+     "beispiel": "Wie bestimmst du den Spiegelpunkt von P(2|3|4) an der Ebene E: x₃ = 0?"
     },
     {
      "text": "Abstände zwischen Punkten, Geraden und Ebenen bestimmen",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Wie groß ist der Abstand des Punktes P(1|2|3) von der Ebene E: x₁ + 2x₂ + 2x₃ = 9?"
     },
     {
      "text": "Geometrische Objekte an Ebenen spiegeln",
      "eA": true,
-     "beispiel": ""
+     "beispiel": "Wie bestimmst du die Bildgerade einer Geraden g bei der Spiegelung an einer Ebene E?"
     }
    ]
   }
