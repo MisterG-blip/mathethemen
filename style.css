@@ -54,8 +54,6 @@ h2{font:700 19px/1.25 system-ui,sans-serif;margin:0 0 4px;text-shadow:0 0 18px c
 #todo{margin:-4px 0 14px;padding-bottom:6px;border-bottom:1px solid var(--line)}
 .chips .tn{border-color:var(--accent);box-shadow:0 0 8px rgba(95,212,255,.3)}
 .chips .tg{border-color:var(--lv1)}
-summary[data-mk="n"]>span:first-child::after{content:"▶ nächster Schritt";color:var(--accent);font:10px var(--mono);margin-left:8px}
-summary[data-mk="g"]>span:first-child::after{content:"! erst festigen";color:var(--lv1);font:10px var(--mono);margin-left:8px}
 .lab{font:11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:10px}
 details{border-top:1px solid var(--line)}
 details details{margin-left:12px}
@@ -102,3 +100,5 @@ summary{cursor:pointer;padding:7px 2px;display:flex;justify-content:space-betwee
 #wipe button{font:11px var(--mono);padding:2px 9px;border-color:rgba(255,107,107,.5)}#wipe .warn{color:var(--lv1)}
 .c .pt{font-size:12px}
 @media print{#print .pg{columns:2;column-gap:7mm}#print .pg section{break-inside:avoid}#print td,#print th{font-size:8.5pt;padding:1px 4px}}
+.vid{flex-basis:100%;font-size:12px;color:var(--accent);text-decoration:none}.vid:hover,.vid:focus-visible{text-decoration:underline}#detail>.vid{display:inline-block;margin-top:6px}
+@media print{#print .pv{display:block;font-size:7.5pt;color:#444}}

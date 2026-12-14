@@ -1,9 +1,11 @@
 const JL=["Grundlagen","Studienstufe 1","Studienstufe 2"],LVN=["","unsicher","geht so","sicher"];
 let AR={},N=[],M={};
 const ANG={A:0,S:2.094,L:4.189},KEY="mathe-abi-hh-v2",KP="mathe-abi-hh-prefs";
+const yt=u=>{const m=/(?:youtu\.be\/|[?&]v=|embed\/|shorts\/|live\/)([\w-]{11})/.exec(u||"");if(!m)return"";const t=/[?&](?:t|start)=(?:(\d+)h)?(?:(\d+)m)?(\d+)?s?/.exec(u),s=t?(+t[1]||0)*3600+(+t[2]||0)*60+(+t[3]||0):0;return"https://youtu.be/"+m[1]+(s?"?t="+s:"")};
+const vl=(u,l)=>u?`<a class="vid" href="${u}" target="_blank" rel="noopener noreferrer">▶ ${l}</a>`:"";
 function init(d){
  AR=d.bereiche;
- N=d.themen.map(t=>({id:t.id,name:t.name,k:t.kurz||t.name,st:t.stufe,a:t.bereich,dep:t.baut_auf||[],e:!!t.nur_eA,j:t.jahr,m:t.modul||"",mn:t.modulname||"",w:t.wahl||"",c:t.kompetenzen.map(k=>({t:k.text,e:(t.nur_eA||k.eA)?1:0,b:k.beispiel||""}))}));
+ N=d.themen.map(t=>({id:t.id,name:t.name,k:t.kurz||t.name,st:t.stufe,a:t.bereich,dep:t.baut_auf||[],e:!!t.nur_eA,j:t.jahr,m:t.modul||"",v:yt(t.video),mn:t.modulname||"",w:t.wahl||"",c:t.kompetenzen.map(k=>({t:k.text,e:(t.nur_eA||k.eA)?1:0,b:k.beispiel||"",v:yt(k.video)}))}));
  M=Object.fromEntries(N.map(n=>[n.id,n]));
  N.forEach(n=>n.dep.forEach(x=>(M[x].fol=M[x].fol||[]).push(n.id)));
  const g={};N.forEach(n=>{const k=n.a+n.st;(g[k]=g[k]||[]).push(n)});
@@ -64,12 +66,12 @@ function draw(){
   ctx.globalAlpha=n.fd;ctx.fillStyle=S.nx.has(n.id)?acc:ink;ls.forEach((s,i)=>{ctx.strokeText(s,n.sx,y0+i*lh);ctx.fillText(s,n.sx,y0+i*lh)})});
  ctx.globalAlpha=1}
 const chk=n=>n.c.map((c,i)=>{if(S.ga&&c.e)return"";const k=n.id+"."+i,v=S.lv[k]||0;
- return `<div class="c"><span class="ct">${c.t}${c.e?'<b class="ea">eA</b>':""}</span><span class="lv" role="group" aria-label="Selbsteinschätzung">${[1,2,3].map(l=>`<button class="l${l}${v==l?" s":""}" data-k="${k}" data-l="${l}" aria-pressed="${v==l}" aria-label="${LVN[l]}" title="${LVN[l]}"></button>`).join("")}</span>${c.b?`<details class="bsp"><summary>Beispiel</summary><div>${c.b}</div></details>`:""}</div>`}).join("");
+ return `<div class="c"><span class="ct">${c.t}${c.e?'<b class="ea">eA</b>':""}</span><span class="lv" role="group" aria-label="Selbsteinschätzung">${[1,2,3].map(l=>`<button class="l${l}${v==l?" s":""}" data-k="${k}" data-l="${l}" aria-pressed="${v==l}" aria-label="${LVN[l]}" title="${LVN[l]}"></button>`).join("")}</span>${c.b?`<details class="bsp"><summary>Beispiel</summary><div>${c.b}</div></details>`:""}${vl(c.v,"Video auf YouTube")}</div>`}).join("");
 const chips=l=>l.filter(i=>!hid(M[i])).map(i=>`<button data-go="${i}">${M[i].name}</button>`).join("")||'<span class="cnt">keine</span>';
 function renderDetail(){
  const n=M[S.sel],el=$("#detail");
  if(!n){el.innerHTML='<p class="lab">Klicke im Netz ein Thema an. Dann siehst du, was du vorher können musst (nach unten) und worauf es aufbaut (nach oben).</p>';return}
- el.innerHTML=`<h2 style="color:var(--c${n.a})">${n.name}${n.e?'<b class="ea">nur eA</b>':""}</h2><div class="cnt">${AR[n.a]} · ${JL[n.j]}${n.m?" · Modul "+n.m+(n.mn?" ("+n.mn+")":""):""}${n.w?" · Wahlpflicht":""} · <span data-cnt="${n.id}"></span> sicher</div>
+ el.innerHTML=`<h2 style="color:var(--c${n.a})">${n.name}${n.e?'<b class="ea">nur eA</b>':""}</h2><div class="cnt">${AR[n.a]} · ${JL[n.j]}${n.m?" · Modul "+n.m+(n.mn?" ("+n.mn+")":""):""}${n.w?" · Wahlpflicht":""} · <span data-cnt="${n.id}"></span> sicher</div>${vl(n.v,"Überblicksvideo auf YouTube")}
  <div class="lab">Das musst du vorher können</div><div class="chips">${chips(n.dep)}</div>
  <div class="lab">Darauf baut auf</div><div class="chips">${chips(n.fol||[])}</div>
  <div class="lab">Meine Einschätzung <button class="pt" data-pt="${n.id}">Thema drucken</button></div><div class="lg"><i class="l1"></i>unsicher <i class="l2"></i>geht so <i class="l3"></i>sicher</div>${chk(n)}`}
@@ -96,7 +98,6 @@ function renderTodo(P){
  $("#todo").innerHTML=h}
 function counts(){
  const P=plan();S.nx=new Set(P.nx.map(n=>n.id));S.gp=new Set(P.gl);renderTodo(P);
- document.querySelectorAll("[data-sel]").forEach(e=>e.setAttribute("data-mk",S.nx.has(e.dataset.sel)?"n":S.gp.has(e.dataset.sel)?"g":""));
  document.querySelectorAll("[data-cnt]").forEach(e=>{const[d,t]=cnt(M[e.dataset.cnt]);e.textContent=d+"/"+t});
  let html="",TD=0,TT=0;
  Object.keys(AR).forEach(a=>{let d=0,t=0,u=0,g=0;vis().filter(n=>n.a==a).forEach(n=>{const c=cnt(n);d+=c[0];t+=c[1];u+=c[2];g+=c[3]});TD+=d;TT+=t;
@@ -114,8 +115,8 @@ let PR=null;
 function buildPrint(){const ids=PR&&PR.ids,op=PR&&PR.open;
  let h=`<h1>Mathe-Abitur Hamburg: Checkliste</h1><p class="pm">${S.ga?"nur gA":"gA und eA"} · ${S.w?"Wahlpflicht Modul "+S.w:"beide Wahlmodule"} · Stand ${new Date().toLocaleDateString("de-DE")}${op?" · nur noch nicht sichere Kompetenzen":""} · ■ = meine Einschätzung</p>`;
  Object.keys(AR).forEach(a=>{const L=vis().filter(n=>n.a==a&&(!ids||ids.has(n.id))).sort((x,y)=>x.st-y.st||x.j-y.j);if(!L.length)return;
-  const rows=n=>n.c.map((c,i)=>{if(S.ga&&c.e)return"";const v=S.lv[n.id+"."+i]||0;if(op&&v==3)return"";return`<tr><td>${c.t}${c.e?" (eA)":""}</td>${[1,2,3].map(l=>`<td>${v==l?"■":"□"}</td>`).join("")}</tr>`}).join("");
-  const sec=L.filter(n=>rows(n)).map(n=>`<section><h3>${n.name}${n.e?" (nur eA)":""}<small>${JL[n.j]}${n.m?" · Modul "+n.m:""}</small></h3><table><thead><tr><th>Kompetenz</th><th>unsicher</th><th>geht so</th><th>sicher</th></tr></thead><tbody>${rows(n)}</tbody></table></section>`).join("");if(sec)h+=`<h2>${AR[a]}</h2><div class="pg">${sec}</div>`});
+  const rows=n=>n.c.map((c,i)=>{if(S.ga&&c.e)return"";const v=S.lv[n.id+"."+i]||0;if(op&&v==3)return"";return`<tr><td>${c.t}${c.e?" (eA)":""}${c.v?`<small class="pv">▶ ${c.v.slice(8)}</small>`:""}</td>${[1,2,3].map(l=>`<td>${v==l?"■":"□"}</td>`).join("")}</tr>`}).join("");
+  const sec=L.filter(n=>rows(n)).map(n=>`<section><h3>${n.name}${n.e?" (nur eA)":""}<small>${JL[n.j]}${n.m?" · Modul "+n.m:""}${n.v?" · ▶ "+n.v.slice(8):""}</small></h3><table><thead><tr><th>Kompetenz</th><th>unsicher</th><th>geht so</th><th>sicher</th></tr></thead><tbody>${rows(n)}</tbody></table></section>`).join("");if(sec)h+=`<h2>${AR[a]}</h2><div class="pg">${sec}</div>`});
  $("#print").innerHTML=h}
 addEventListener("beforeprint",buildPrint);addEventListener("afterprint",()=>{PR=null});
 const doPrint=p=>{PR=p;buildPrint();print()};
