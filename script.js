@@ -48,7 +48,7 @@ function draw(){
  hits=[];
  [...L].sort((a,b)=>b.z-a.z).forEach(n=>{
   const r=Math.max(4.5,11*n.f*(1-.35*n.d)),col=V("--c"+n.a),[d,t,u,g]=cnt(n),rt=d+u+g,fr=t?rt/t:0,mn=rt?(d*3+g*2+u)/rt:0,fc=V(mn>=2.5?"--lv3":mn>=1.67?"--lv2":"--lv1");
-  ctx.globalAlpha=fade(n);ctx.shadowColor=col;ctx.shadowBlur=fade(n)>.6?12:0;
+  ctx.globalAlpha=fade(n);ctx.shadowColor=col;ctx.shadowBlur=fade(n)>.6?8:0;
   ctx.beginPath();ctx.arc(n.sx,n.sy,r,0,7);ctx.fillStyle=bg;ctx.fill();
   ctx.lineWidth=2.5;ctx.strokeStyle=col;ctx.setLineDash(n.e?[4,3]:[]);ctx.stroke();ctx.setLineDash([]);
   if(fr>0){ctx.beginPath();ctx.moveTo(n.sx,n.sy);ctx.arc(n.sx,n.sy,r-3.5,-1.5708,-1.5708+6.2832*fr);ctx.closePath();ctx.fillStyle=fc;ctx.fill()}

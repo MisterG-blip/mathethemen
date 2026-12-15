@@ -1,4 +1,4 @@
-:root{--bg:#040811;--tank:#08172b;--panel:rgba(12,20,40,.8);--ink:#e8efff;--mute:#8fa0c6;--line:rgba(122,162,255,.22);--accent:#5fd4ff;--cB:#7ee8b8;--cA:#5eb4ff;--cS:#ffbb55;--cL:#c58bff;--lv1:#ff6b6b;--lv2:#ffcc4d;--lv3:#4dffa6;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--font:Bahnschrift,"DIN Alternate","Roboto Condensed",system-ui,sans-serif;--bg:#06090b;--tank:#0a1316;--panel:rgba(9,15,17,.82);--ink:#d3e2de;--mute:#7f948f;--line:rgba(120,190,185,.26);--pink:#c2487f;--accent:#4fb8b8;--cB:#c9a063;--cA:#4fb8c4;--cS:#c95a8e;--cL:#8f7fd0;--lv1:#d9603b;--lv2:#d6aa3c;--lv3:#5fb487;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{background:var(--bg);scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -104,3 +104,38 @@ summary{cursor:pointer;padding:7px 2px;display:flex;justify-content:space-betwee
 @media print{#print .pv{display:block;font-size:7.5pt;color:#444}}
 .back{font-size:13px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--accent);border-radius:4px;padding:6px 13px;text-decoration:none;transition:border-color .15s,box-shadow .15s}.back:hover{border-color:var(--accent);box-shadow:0 0 12px rgba(95,212,255,.25)}.back:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .logo{display:inline-block;margin-bottom:10px;opacity:.85;transition:opacity .15s,filter .15s}.logo:hover,.logo:focus-visible{opacity:1;filter:drop-shadow(0 0 10px rgba(95,212,255,.45))}.logo img{display:block;height:49px;width:auto}
+
+/* Nostromo: gedämpfte Phosphor-Optik, Pink nur als seltener Akzent */
+html{background:var(--bg)}
+body{font:15px/1.45 var(--font)}
+body::before{background:radial-gradient(90% 70% at 30% 10%,rgba(50,110,115,.12),transparent 65%),radial-gradient(85% 75% at 50% 40%,transparent 50%,#020405 100%),linear-gradient(rgba(120,190,185,.045) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,rgba(120,190,185,.045) 1px,transparent 1px) 0 0/40px 40px}
+h1{font:600 clamp(1.5rem,3.6vw,2.2rem)/1.1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);text-shadow:0 0 14px rgba(79,184,184,.35)}
+button,.tab,.back{font-family:var(--font);font-size:12px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line);border-radius:2px;background:rgba(120,190,185,.04);color:var(--ink);padding:7px 13px;box-shadow:none}
+.chips button,.bsp summary,#plist button{text-transform:none;letter-spacing:.02em}
+button:hover,.back:hover{border-color:var(--accent);color:var(--accent);background:rgba(79,184,184,.08);box-shadow:0 0 10px rgba(79,184,184,.18)}
+button.on,button.on:hover,.tab.on{background:rgba(79,184,184,.16);border-color:var(--accent);color:#e6f5f2;box-shadow:inset 0 0 12px rgba(79,184,184,.22),0 0 10px rgba(79,184,184,.2)}
+.back{color:var(--accent)}
+#todo-btn{border-color:rgba(201,90,142,.7);color:#e58db3}
+#todo-btn:hover{border-color:#e58db3;color:#f3b4cf;background:rgba(201,90,142,.12);box-shadow:0 0 10px rgba(201,90,142,.2)}
+#todo-btn[aria-pressed=true]{background:rgba(201,90,142,.2);color:#ffd3e6;box-shadow:inset 0 0 12px rgba(201,90,142,.25)}
+.cap{background:linear-gradient(180deg,#121b1e,#0a1013);border:1px solid var(--line);border-radius:0;color:var(--mute)}
+.cap:first-child,aside{border-top:2px solid;border-image:linear-gradient(90deg,rgba(194,72,127,.6) 50%,rgba(79,184,184,.6) 50%) 1}
+.cap.low{border-top:0;color:var(--accent)}
+#stage{background:radial-gradient(ellipse 70% 60% at 50% 45%,#10292d 0%,#09151a 58%,#04090c 100%);border-left:1px solid var(--line);border-right:1px solid var(--line);box-shadow:inset 0 0 70px rgba(79,184,184,.08)}
+aside{background:var(--panel);border-radius:0;box-shadow:none}
+.leg,.hint{background:rgba(4,10,12,.72);border-radius:2px}
+.leg{border:1px solid var(--line)}
+#pdlg .box{background:#0a1214;border-radius:2px}
+#boot{background:rgba(3,8,12,.94)}
+.led{background:var(--accent);box-shadow:0 0 6px var(--accent)}
+.ea{border-radius:2px}
+.footer-nav{border-top:1px solid var(--line)}
+/* Einheitliche Rahmen: überall dieselbe dunkle Linie, Magenta nur als Akzent */
+:root{--frame:#1f4549}
+.cap,.cap:first-child,.cap.low,aside,.leg,#pdlg .box{border:1px solid var(--frame);border-image:none;border-radius:0}
+.cap.low{border-top:0}
+#stage{border-left:1px solid var(--frame);border-right:1px solid var(--frame)}
+.footer-nav{border-top:1px solid var(--frame)}
+#todo-btn{border-color:var(--line);color:var(--ink)}
+#todo-btn:hover{border-color:var(--accent);color:var(--accent);background:rgba(79,184,184,.08);box-shadow:0 0 10px rgba(79,184,184,.18)}
+#todo-btn[aria-pressed=true],#todo-btn[aria-pressed=true]:hover{border-color:rgba(201,90,142,.8);background:rgba(201,90,142,.2);color:#ffd3e6;box-shadow:inset 0 0 12px rgba(201,90,142,.25)}
