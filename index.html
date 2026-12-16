@@ -10,7 +10,10 @@
     </head>
     <body>
         <header><div class="eyebrow">Mission Control · Mathematik Hamburg</div><h1>Skillbaum Mathe-Abitur</h1><p>Der Skillbaum zeigt dir, was du schon draufhast, welche Fähigkeiten noch fehlen und welche Herausforderungen als Nächstes auf dich warten.</p></header>
-            <div class="bar"><a class="back" href="https://ichwillzocken.com/mathelanding">← Zur Landing Page</a><button id="ga" aria-pressed="false">Niveau: eA</button><button id="reset">Ansicht zurücksetzen</button><button id="todo-btn" aria-pressed="false">Nächste Mission</button><button id="prn">Druckansicht</button><span class="seg" aria-label="Wahlpflichtmodul"><button class="wb on" data-w="">Beide Wahlmodule</button><button class="wb" data-w="6">Geometrie-Modul</button><button class="wb" data-w="7">Algebra-Modul</button></span><span class="seg"><button class="jb on" data-j="">Alle Stufen</button><button class="jb" data-j="0">Grundlagen</button><button class="jb" data-j="1">Studienstufe 1</button><button class="jb" data-j="2">Studienstufe 2</button></span></div>
+            <div class="bar"><a class="back" href="https://ichwillzocken.com/mathelanding">← Zur Landing Page</a>
+            <div class="grp" role="group" aria-label="Ansicht"><button id="reset">Ansicht zurücksetzen</button><button id="todo-btn" aria-pressed="false">Nächste Mission</button></div>
+            <div class="grp" role="group" aria-label="Themen"><button id="ga" aria-pressed="false">Niveau: eA</button><span class="seg" aria-label="Wahlpflichtmodul"><button class="wb on" data-w="">Beide Wahlmodule</button><button class="wb" data-w="6">Geometrie-Modul</button><button class="wb" data-w="7">Algebra-Modul</button></span><span class="seg"><button class="jb on" data-j="">Alle Stufen</button><button class="jb" data-j="0">Grundlagen</button><button class="jb" data-j="1">Studienstufe 1</button><button class="jb" data-j="2">Studienstufe 2</button></span></div>
+            <button id="prn">Überischt drucken</button></div>
         <main>
             <div class="pod"><div class="cap"><span class="led"></span><span>Monitor MATH-01</span><span id="tm"></span></div>
             <div id="stage"><canvas id="cv" aria-label="Drehbares 3D-Netz der Abiturthemen"></canvas>
@@ -20,7 +23,7 @@
             <aside class="fr"><div class="scr"><div class="tabs"><button class="tab on" data-t="d">Thema</button><button class="tab" data-t="t">Alle Themen</button><button class="tab" data-t="n">Als Nächstes</button></div>
             <div class="prog" id="prog"></div><div id="todo"></div><div id="detail"></div><div id="tree" hidden></div><div id="next" hidden></div></div></aside>
         </main>
-        <div id="pdlg" hidden role="dialog" aria-modal="true" aria-labelledby="pdh"><div class="box fr"><h2 id="pdh">Druckansicht</h2><p class="note">Wähle die Themen für den Ausdruck. Die aktiven Filter (Niveau, Wahlmodul) gelten mit.</p><div id="plist"></div><label class="opt"><input type="checkbox" id="popen"> Nur Kompetenzen, die noch nicht sicher sind</label><div class="row"><button id="pgo" class="on">Drucken</button><button id="pno">Abbrechen</button></div></div></div>
+        <div id="pdlg" hidden role="dialog" aria-modal="true" aria-labelledby="pdh"><div class="box fr"><h2 id="pdh">Übersicht der Themen / Kompetenzen</h2><p class="note">Wähle die Themen für den Ausdruck. Die aktiven Filter (Niveau, Wahlmodul) gelten mit.</p><div id="plist"></div><label class="opt"><input type="checkbox" id="popen"> Nur Kompetenzen, die noch nicht sicher sind</label><div class="row"><button id="pgo" class="on">Drucken</button><button id="pno">Abbrechen</button></div></div></div>
         <div id="print"></div>
         <nav class="footer-nav">
             <a class="logo" href="https://ichwillzocken.com" aria-label="ichwillzocken.com"><img src="/fuchs-logo.png" alt="Fuchs-Logo" width="44" height="49"></a>

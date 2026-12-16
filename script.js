@@ -137,11 +137,18 @@ $("#prn").onclick=()=>{$("#plist").innerHTML=Object.keys(AR).map(a=>{const L=vis
 $("#pno").onclick=()=>{$("#pdlg").hidden=true;$("#prn").focus()};
 $("#pdlg").addEventListener("keydown",e=>{if(e.key=="Escape")$("#pno").click()});
 $("#pgo").onclick=()=>{const ids=new Set([...document.querySelectorAll("#plist input[data-pb]:checked")].map(c=>c.value));$("#pdlg").hidden=true;doPrint({ids,open:$("#popen").checked})};
-function tmRender(){const d=ls.get(TK),el=$("#tm");if(!d){el.innerHTML='<button id="tmb" title="Eigenen Klausurtermin eintragen (nur in diesem Browser gespeichert)">Termin setzen</button>';return}
+const tmOk=d=>/^20\d\d-\d\d-\d\d$/.test(d||"");
+function tmRender(){const d=ls.get(TK),el=$("#tm");if(!tmOk(d)){el.innerHTML='<button id="tmb" title="Eigenen Klausurtermin eintragen (nur in diesem Browser gespeichert)">Termin setzen</button>';return}
  const t=new Date(d+"T00:00"),n=new Date();n.setHours(0,0,0,0);const k=Math.round((t-n)/864e5);
  el.innerHTML=`<button id="tmb" title="Klausurtermin ändern">${k>0?"T – "+k+" Tage":k==0?"Klausur heute":"Termin vorbei"}</button>`}
-$("#tm").addEventListener("click",e=>{if(!e.target.closest("#tmb"))return;$("#tm").innerHTML=`<input type="date" id="tmi" aria-label="Klausurtermin" value="${ls.get(TK)||""}">`;const i=$("#tmi");i.focus();
- const done=()=>{i.value?ls.set(TK,i.value):ls.del(TK);tmRender()};i.addEventListener("change",done);i.addEventListener("blur",done)});
+$("#tm").addEventListener("click",e=>{if(!e.target.closest("#tmb"))return;const el=$("#tm"),old=ls.get(TK);
+ el.innerHTML=`<input type="date" id="tmi" min="2000-01-01" max="2099-12-31" aria-label="Klausurtermin" value="${tmOk(old)?old:""}"> <button id="tmok">OK</button>`;
+ const i=$("#tmi"),ok=$("#tmok");let open=true;i.focus();
+ const done=save=>{if(!open)return;open=false;if(save&&!i.validity.badInput){if(!i.value)ls.del(TK);else if(tmOk(i.value))ls.set(TK,i.value)}tmRender()};
+ const key=ev=>{if(ev.key=="Enter"){ev.preventDefault();done(true)}else if(ev.key=="Escape")done(false)};
+ i.addEventListener("keydown",key);ok.addEventListener("click",ev=>{ev.stopPropagation();done(true)});
+ const out=()=>setTimeout(()=>{if(open&&document.activeElement!==i&&document.activeElement!==ok)done(true)},0);
+ i.addEventListener("blur",out);ok.addEventListener("blur",out)});
 tmRender();
 $("#wipe").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const w=$("#wipe");
  if(b.id=="wipe-btn"){w.innerHTML='<span class="warn">Alle lokalen Daten löschen? Lernstand und Klausurtermin gehen verloren.</span> <button id="wipe-ok">Löschen</button> <button id="wipe-no">Abbrechen</button>';$("#wipe-no").focus()}
