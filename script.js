@@ -104,7 +104,7 @@ function counts(){
   document.querySelectorAll('[data-ar="'+a+'"]').forEach(e=>e.textContent=d+"/"+t);
   const p=x=>t?100*x/t:0;
   html+=`<div><b style="color:var(--c${a})">${AR[a]}</b><br>${d} sicher · ${g} geht so · ${u} unsicher · ${t} gesamt<div class="track"><i style="width:${p(d)}%;background:var(--lv3)"></i><i style="width:${p(g)}%;background:var(--lv2)"></i><i style="width:${p(u)}%;background:var(--lv1)"></i></div></div>`});
- $("#prog").innerHTML=html;$("#tel").innerHTML=Object.keys(AR).map(a=>{let d=0,t=0;vis().filter(n=>n.a==a).forEach(n=>{const c=cnt(n);d+=c[0];t+=c[1]});return`<span title="${AR[a]}"><b style="color:var(--c${a})">${a}</b> ${d}/${t}</span>`}).join("");$("#pct").textContent="Sicher: "+(TT?Math.round(100*TD/TT):0)+" %";
+ $("#prog").innerHTML=html;document.querySelectorAll("[data-leg]").forEach(e=>{let d=0,t=0;vis().filter(n=>n.a==e.dataset.leg).forEach(n=>{const c=cnt(n);d+=c[0];t+=c[1]});e.textContent=d+"/"+t});$("#pct").textContent="Sicher: "+(TT?Math.round(100*TD/TT):0)+" %";
  if(S.tab=="n")renderNext()}
 function select(id){S.sel=id;anc=new Set;des=new Set;if(id){rel(id,"dep",anc);rel(id,"fol",des)}
  renderDetail();counts();draw()}
@@ -171,3 +171,18 @@ cv.addEventListener("pointercancel",e=>P.delete(e.pointerId));
 cv.addEventListener("wheel",e=>{e.preventDefault();S.zoom=Math.min(2.6,Math.max(.5,S.zoom*Math.exp(-e.deltaY*.001)));draw()},{passive:false});
 new ResizeObserver(draw).observe(cv);matchMedia("(prefers-color-scheme:dark)").addEventListener("change",draw);
 fetch("themen.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{init(d);syncUI();all();boot()}).catch(()=>{$("#boot")&&$("#boot").remove();$("#detail").innerHTML='<p class="lab">Die Datei themen.json konnte nicht geladen werden. Bitte die Seite über einen Webserver öffnen (nicht per Doppelklick) und prüfen, ob die JSON-Datei gültig ist.</p>'});
+
+// Wechselschalter: nur die aktive Option ist sichtbar, ein Klick schaltet zur nächsten
+document.querySelectorAll(".seg").forEach(seg=>seg.addEventListener("click",e=>{
+ const b=e.target.closest("button.on");if(!b)return;e.stopPropagation();
+ const n=b.nextElementSibling||seg.firstElementChild;n.click();n.focus()},true));
+
+// Fortschrittsbalken ein- und ausblenden
+const showProg=on=>{$("#prog").hidden=!on;const b=$("#prog-btn");b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)};
+showProg(ls.get("mathe-abi-hh-prog")==="1");
+$("#prog-btn").onclick=()=>{const on=$("#prog").hidden;ls.set("mathe-abi-hh-prog",on?"1":"0");showProg(on)};
+
+// Legende: Zustand merken
+const leg=$(".leg"),legSaved=ls.get("mathe-abi-hh-legende");
+if(legSaved!==null)leg.open=legSaved==="1";
+leg.addEventListener("toggle",()=>ls.set("mathe-abi-hh-legende",leg.open?"1":"0"));

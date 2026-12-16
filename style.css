@@ -143,3 +143,21 @@ aside{background:var(--panel);border-radius:0;box-shadow:none}
 .grp{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;border-left:1px solid var(--line);padding-left:10px}
 .gl{font-size:12px;color:var(--mute)}
 #prn{margin-left:auto}
+.seg button:not(.on){display:none}
+.seg button::after{content:" ⇄";opacity:.7}
+/* Baum links (2/3, Breite:Höhe 2:1), Liste rechts gleich hoch */
+@media (min-width:861px){
+main{grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:stretch}
+.pod{align-self:start}
+#stage{height:auto;min-height:0;aspect-ratio:2/1}
+aside{contain:size;max-height:none;min-height:0}
+.scr{min-height:0;overflow:auto}
+}
+/* Drucken-Knopf deutlich hervorheben */
+#prn,#prn:hover{background:#b03a70;border-color:#ff9cc4;color:#fff;font-weight:700;box-shadow:0 0 14px rgba(194,72,127,.6)}
+#prn:hover{background:#c74a83}
+.prog[hidden]{display:none}
+#prog-btn{margin-left:auto}
+.tabs{flex-wrap:wrap}
+.leg summary{font-size:12px;font-weight:700;border:1px solid var(--accent);padding:4px 10px;border-radius:3px}
+.leg b{float:right;margin-left:14px;color:var(--ink)}
